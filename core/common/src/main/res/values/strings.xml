@@ -1,0 +1,46 @@
+<resources>
+    <string name="nav_home">首页</string>
+    <string name="nav_planner">计划</string>
+    <string name="nav_workout">训练</string>
+    <string name="nav_report">报告</string>
+    <string name="nav_profile">我的</string>
+
+    <string name="label_training_goal_build_muscle">增肌</string>
+    <string name="label_training_goal_lose_fat">减脂</string>
+    <string name="label_training_goal_toning">塑形</string>
+    <string name="label_training_goal_performance">体能提升</string>
+    <string name="label_training_goal_maintain">保持状态</string>
+
+    <string name="label_training_level_beginner">新手</string>
+    <string name="label_training_level_intermediate">进阶</string>
+    <string name="label_training_level_advanced">高级</string>
+
+    <string name="label_training_scene_gym">健身房</string>
+    <string name="label_training_scene_home">居家</string>
+    <string name="label_training_scene_hybrid">混合</string>
+
+    <string name="label_gender_female">女性</string>
+    <string name="label_gender_male">男性</string>
+    <string name="label_gender_non_binary">非二元</string>
+    <string name="label_gender_prefer_not_to_say">不方便透露</string>
+
+    <string name="label_equipment_dumbbells">哑铃</string>
+    <string name="label_equipment_resistance_bands">弹力带</string>
+    <string name="label_equipment_bench">训练凳</string>
+    <string name="label_equipment_barbell">杠铃</string>
+    <string name="label_equipment_cardio_machine">有氧器械</string>
+
+    <string name="label_diet_high_protein">高蛋白</string>
+    <string name="label_diet_vegetarian">素食</string>
+    <string name="label_diet_low_carb">低碳</string>
+    <string name="label_diet_lactose_free">无乳糖</string>
+    <string name="label_diet_no_beef">不吃牛肉</string>
+
+    <string name="label_dining_mode_home">以家里准备为主</string>
+    <string name="label_dining_mode_eat_out">以外食为主</string>
+    <string name="label_dining_mode_mixed">家里和外食混合</string>
+
+    <string name="label_cooking_effort_low">尽量省事</string>
+    <string name="label_cooking_effort_medium">可以适度准备</string>
+    <string name="label_cooking_effort_high">愿意认真备餐</string>
+</resources>

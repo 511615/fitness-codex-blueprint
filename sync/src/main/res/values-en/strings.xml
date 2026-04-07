@@ -1,0 +1,36 @@
+<resources>
+    <string name="sync_notification_channel_name">Sync and export</string>
+    <string name="sync_notification_title">Data sync</string>
+    <string name="sync_notification_success_body">%1$d items synced successfully</string>
+    <string name="sync_notification_partial_body">%1$d items synced, %2$d failed</string>
+    <string name="sync_export_title">Local export</string>
+    <string name="sync_export_success_body">%1$s exported successfully</string>
+    <string name="sync_export_failed_body">%1$s export failed</string>
+
+    <string name="release_check_app_identity_title">App identity</string>
+    <string name="release_check_app_identity_ready">The beta package name is in place.</string>
+    <string name="release_check_app_identity_action">A placeholder package name is still being used.</string>
+    <string name="release_check_icon_title">App icon</string>
+    <string name="release_check_icon_ready">Launcher and round icons are configured.</string>
+    <string name="release_check_icon_action">Launcher icon setup is still incomplete.</string>
+    <string name="release_check_migration_title">Database upgrade baseline</string>
+    <string name="release_check_migration_ready">A safe upgrade path from v8 to the beta baseline is configured.</string>
+    <string name="release_check_migration_action">A safe upgrade path from the beta baseline is still missing.</string>
+    <string name="release_check_notification_title">Notification permission</string>
+    <string name="release_check_notification_ready">Sync and export notifications are available.</string>
+    <string name="release_check_notification_not_required">This Android version does not require a runtime notification permission.</string>
+    <string name="release_check_notification_action">Notification permission still needs to be verified on Android 13+.</string>
+    <string name="release_check_sync_title">Sync queue health</string>
+    <string name="release_check_sync_ready">There are no pending or failed sync items.</string>
+    <string name="release_check_sync_action">Pending or failed sync items still need attention.</string>
+    <string name="release_check_health_title">Health Connect preview</string>
+    <string name="release_check_health_ready">The read-only Health Connect preview is connected.</string>
+    <string name="release_check_health_permission">Health Connect read permissions still need to be granted.</string>
+    <string name="release_check_health_unavailable">Health Connect is unavailable on this device.</string>
+    <string name="release_check_export_title">Local export</string>
+    <string name="release_check_export_ready">At least one export has completed successfully.</string>
+    <string name="release_check_export_action">Run and verify a successful export before beta release.</string>
+    <string name="release_check_debug_title">Beta UI cleanup</string>
+    <string name="release_check_debug_ready">Obvious debug placeholders and dead-end actions have been removed.</string>
+    <string name="release_check_debug_action">Debug-only UI artifacts or dead-end actions are still visible.</string>
+</resources>

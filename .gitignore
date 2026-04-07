@@ -1,0 +1,14 @@
+.gradle/
+.gradle-home/
+.gradle-home*/
+.android-home/
+.android-home*/
+.idea/
+build/
+*/build/
+local.properties
+captures/
+.localappdata/
+.userprofile/
+.tmp/
+.tmp*/

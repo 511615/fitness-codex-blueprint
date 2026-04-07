@@ -1,0 +1,522 @@
+{
+  "templates": [
+    {
+      "id": -101,
+      "name": "Muscle Gain Basics",
+      "description": "A four-day split that balances upper push, upper pull and lower body volume without being hard to follow.",
+      "days": [
+        {
+          "dayOfWeek": "MONDAY",
+          "exercises": [
+            {
+              "exerciseId": "dumbbell_bench_press",
+              "exerciseName": "Dumbbell Bench Press",
+              "exerciseShortDescription": "Main upper-body push movement.",
+              "setCount": 4,
+              "targetType": "REPS",
+              "targetReps": 10,
+              "restSeconds": 90,
+              "notes": "Keep 1 to 2 reps in reserve.",
+              "warmUpSets": 1,
+              "progressiveOverload": true
+            },
+            {
+              "exerciseId": "one_arm_dumbbell_row",
+              "exerciseName": "One Arm Dumbbell Row",
+              "exerciseShortDescription": "Build back thickness and control.",
+              "setCount": 4,
+              "targetType": "REPS",
+              "targetReps": 10,
+              "restSeconds": 75,
+              "notes": "",
+              "warmUpSets": 1,
+              "progressiveOverload": true
+            },
+            {
+              "exerciseId": "shoulder_press",
+              "exerciseName": "Shoulder Press",
+              "exerciseShortDescription": "Build overhead pressing strength.",
+              "setCount": 3,
+              "targetType": "REPS",
+              "targetReps": 10,
+              "restSeconds": 75,
+              "notes": "",
+              "warmUpSets": 0,
+              "progressiveOverload": true
+            }
+          ]
+        },
+        {
+          "dayOfWeek": "TUESDAY",
+          "exercises": [
+            {
+              "exerciseId": "goblet_squat",
+              "exerciseName": "Goblet Squat",
+              "exerciseShortDescription": "Easy-to-learn lower-body volume anchor.",
+              "setCount": 4,
+              "targetType": "REPS",
+              "targetReps": 12,
+              "restSeconds": 90,
+              "notes": "",
+              "warmUpSets": 1,
+              "progressiveOverload": true
+            },
+            {
+              "exerciseId": "romanian_deadlift",
+              "exerciseName": "Romanian Deadlift",
+              "exerciseShortDescription": "Strengthen the posterior chain.",
+              "setCount": 4,
+              "targetType": "REPS",
+              "targetReps": 10,
+              "restSeconds": 90,
+              "notes": "",
+              "warmUpSets": 1,
+              "progressiveOverload": true
+            },
+            {
+              "exerciseId": "walking_lunge",
+              "exerciseName": "Walking Lunge",
+              "exerciseShortDescription": "Add single-leg control and leg pump.",
+              "setCount": 3,
+              "targetType": "REPS",
+              "targetReps": 12,
+              "restSeconds": 75,
+              "notes": "Count each side.",
+              "warmUpSets": 0,
+              "progressiveOverload": false
+            }
+          ]
+        },
+        {
+          "dayOfWeek": "THURSDAY",
+          "exercises": [
+            {
+              "exerciseId": "incline_dumbbell_press",
+              "exerciseName": "Incline Dumbbell Press",
+              "exerciseShortDescription": "Focus on upper chest and front delts.",
+              "setCount": 4,
+              "targetType": "REPS",
+              "targetReps": 10,
+              "restSeconds": 90,
+              "notes": "",
+              "warmUpSets": 1,
+              "progressiveOverload": true
+            },
+            {
+              "exerciseId": "lat_pulldown",
+              "exerciseName": "Lat Pulldown",
+              "exerciseShortDescription": "Add vertical pulling strength.",
+              "setCount": 4,
+              "targetType": "REPS",
+              "targetReps": 10,
+              "restSeconds": 75,
+              "notes": "",
+              "warmUpSets": 1,
+              "progressiveOverload": true
+            },
+            {
+              "exerciseId": "plank",
+              "exerciseName": "Plank",
+              "exerciseShortDescription": "Finish with trunk stability work.",
+              "setCount": 3,
+              "targetType": "DURATION_SECONDS",
+              "targetDurationSeconds": 45,
+              "restSeconds": 45,
+              "notes": "Keep breathing steady.",
+              "warmUpSets": 0,
+              "progressiveOverload": false
+            }
+          ]
+        },
+        {
+          "dayOfWeek": "FRIDAY",
+          "exercises": [
+            {
+              "exerciseId": "leg_press",
+              "exerciseName": "Leg Press",
+              "exerciseShortDescription": "Stable machine volume for legs.",
+              "setCount": 4,
+              "targetType": "REPS",
+              "targetReps": 12,
+              "restSeconds": 90,
+              "notes": "",
+              "warmUpSets": 1,
+              "progressiveOverload": true
+            },
+            {
+              "exerciseId": "glute_bridge",
+              "exerciseName": "Glute Bridge",
+              "exerciseShortDescription": "Finish with glute drive and hip extension.",
+              "setCount": 4,
+              "targetType": "REPS",
+              "targetReps": 12,
+              "restSeconds": 75,
+              "notes": "",
+              "warmUpSets": 0,
+              "progressiveOverload": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": -102,
+      "name": "Fat Loss Basics",
+      "description": "A simple full-body structure that keeps training density high and recovery manageable during a calorie deficit.",
+      "days": [
+        {
+          "dayOfWeek": "MONDAY",
+          "exercises": [
+            {
+              "exerciseId": "push_up",
+              "exerciseName": "Push Up",
+              "exerciseShortDescription": "Simple upper-body push movement.",
+              "setCount": 3,
+              "targetType": "REPS",
+              "targetReps": 12,
+              "restSeconds": 60,
+              "notes": "",
+              "warmUpSets": 0,
+              "progressiveOverload": true
+            },
+            {
+              "exerciseId": "bodyweight_squat",
+              "exerciseName": "Bodyweight Squat",
+              "exerciseShortDescription": "Lower-body base movement.",
+              "setCount": 4,
+              "targetType": "REPS",
+              "targetReps": 15,
+              "restSeconds": 45,
+              "notes": "",
+              "warmUpSets": 0,
+              "progressiveOverload": false
+            },
+            {
+              "exerciseId": "plank",
+              "exerciseName": "Plank",
+              "exerciseShortDescription": "Build trunk tension without extra fatigue.",
+              "setCount": 3,
+              "targetType": "DURATION_SECONDS",
+              "targetDurationSeconds": 40,
+              "restSeconds": 45,
+              "notes": "",
+              "warmUpSets": 0,
+              "progressiveOverload": false
+            }
+          ]
+        },
+        {
+          "dayOfWeek": "WEDNESDAY",
+          "exercises": [
+            {
+              "exerciseId": "band_row",
+              "exerciseName": "Band Row",
+              "exerciseShortDescription": "Easy back work for frequent sessions.",
+              "setCount": 4,
+              "targetType": "REPS",
+              "targetReps": 15,
+              "restSeconds": 45,
+              "notes": "",
+              "warmUpSets": 0,
+              "progressiveOverload": false
+            },
+            {
+              "exerciseId": "walking_lunge",
+              "exerciseName": "Walking Lunge",
+              "exerciseShortDescription": "Raise heart rate while training legs.",
+              "setCount": 3,
+              "targetType": "REPS",
+              "targetReps": 12,
+              "restSeconds": 45,
+              "notes": "Count each side.",
+              "warmUpSets": 0,
+              "progressiveOverload": false
+            }
+          ]
+        },
+        {
+          "dayOfWeek": "SATURDAY",
+          "exercises": [
+            {
+              "exerciseId": "conditioning",
+              "exerciseName": "Conditioning Circuit",
+              "exerciseShortDescription": "A short conditioning block for extra burn.",
+              "setCount": 4,
+              "targetType": "DURATION_SECONDS",
+              "targetDurationSeconds": 60,
+              "restSeconds": 30,
+              "notes": "Move at a steady pace.",
+              "warmUpSets": 0,
+              "progressiveOverload": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": -103,
+      "name": "Beginner Starter",
+      "description": "A low-pressure two-day template for new users who want a clear starting point and plenty of recovery.",
+      "days": [
+        {
+          "dayOfWeek": "MONDAY",
+          "exercises": [
+            {
+              "exerciseId": "incline_push_up",
+              "exerciseName": "Incline Push Up",
+              "exerciseShortDescription": "Reduce the load and learn pressing control.",
+              "setCount": 3,
+              "targetType": "REPS",
+              "targetReps": 10,
+              "restSeconds": 60,
+              "notes": "",
+              "warmUpSets": 0,
+              "progressiveOverload": false
+            },
+            {
+              "exerciseId": "goblet_squat",
+              "exerciseName": "Goblet Squat",
+              "exerciseShortDescription": "Learn a stable squat path.",
+              "setCount": 3,
+              "targetType": "REPS",
+              "targetReps": 10,
+              "restSeconds": 75,
+              "notes": "",
+              "warmUpSets": 0,
+              "progressiveOverload": false
+            }
+          ]
+        },
+        {
+          "dayOfWeek": "THURSDAY",
+          "exercises": [
+            {
+              "exerciseId": "one_arm_dumbbell_row",
+              "exerciseName": "One Arm Dumbbell Row",
+              "exerciseShortDescription": "Build back engagement and balance.",
+              "setCount": 3,
+              "targetType": "REPS",
+              "targetReps": 10,
+              "restSeconds": 60,
+              "notes": "",
+              "warmUpSets": 0,
+              "progressiveOverload": false
+            },
+            {
+              "exerciseId": "glute_bridge",
+              "exerciseName": "Glute Bridge",
+              "exerciseShortDescription": "Practice hip extension control.",
+              "setCount": 3,
+              "targetType": "REPS",
+              "targetReps": 12,
+              "restSeconds": 60,
+              "notes": "",
+              "warmUpSets": 0,
+              "progressiveOverload": false
+            },
+            {
+              "exerciseId": "plank",
+              "exerciseName": "Plank",
+              "exerciseShortDescription": "Build basic trunk stability.",
+              "setCount": 3,
+              "targetType": "DURATION_SECONDS",
+              "targetDurationSeconds": 30,
+              "restSeconds": 45,
+              "notes": "",
+              "warmUpSets": 0,
+              "progressiveOverload": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": -104,
+      "name": "Home Training",
+      "description": "A home-friendly setup built around bodyweight, bands and a small amount of basic equipment.",
+      "days": [
+        {
+          "dayOfWeek": "MONDAY",
+          "exercises": [
+            {
+              "exerciseId": "push_up",
+              "exerciseName": "Push Up",
+              "exerciseShortDescription": "A reliable home push pattern.",
+              "setCount": 4,
+              "targetType": "REPS",
+              "targetReps": 12,
+              "restSeconds": 60,
+              "notes": "",
+              "warmUpSets": 0,
+              "progressiveOverload": true
+            },
+            {
+              "exerciseId": "band_row",
+              "exerciseName": "Band Row",
+              "exerciseShortDescription": "Simple home pulling work.",
+              "setCount": 4,
+              "targetType": "REPS",
+              "targetReps": 15,
+              "restSeconds": 60,
+              "notes": "",
+              "warmUpSets": 0,
+              "progressiveOverload": true
+            }
+          ]
+        },
+        {
+          "dayOfWeek": "WEDNESDAY",
+          "exercises": [
+            {
+              "exerciseId": "bodyweight_squat",
+              "exerciseName": "Bodyweight Squat",
+              "exerciseShortDescription": "Leg volume with no setup burden.",
+              "setCount": 4,
+              "targetType": "REPS",
+              "targetReps": 15,
+              "restSeconds": 45,
+              "notes": "",
+              "warmUpSets": 0,
+              "progressiveOverload": false
+            },
+            {
+              "exerciseId": "walking_lunge",
+              "exerciseName": "Walking Lunge",
+              "exerciseShortDescription": "Add single-leg intensity at home.",
+              "setCount": 3,
+              "targetType": "REPS",
+              "targetReps": 12,
+              "restSeconds": 45,
+              "notes": "Count each side.",
+              "warmUpSets": 0,
+              "progressiveOverload": false
+            }
+          ]
+        },
+        {
+          "dayOfWeek": "FRIDAY",
+          "exercises": [
+            {
+              "exerciseId": "glute_bridge",
+              "exerciseName": "Glute Bridge",
+              "exerciseShortDescription": "Reinforce hips and glutes.",
+              "setCount": 4,
+              "targetType": "REPS",
+              "targetReps": 15,
+              "restSeconds": 45,
+              "notes": "",
+              "warmUpSets": 0,
+              "progressiveOverload": false
+            },
+            {
+              "exerciseId": "plank",
+              "exerciseName": "Plank",
+              "exerciseShortDescription": "Finish with core work.",
+              "setCount": 3,
+              "targetType": "DURATION_SECONDS",
+              "targetDurationSeconds": 45,
+              "restSeconds": 45,
+              "notes": "",
+              "warmUpSets": 0,
+              "progressiveOverload": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": -105,
+      "name": "Gym Machine Basics",
+      "description": "A stable entry template for users who prefer fixed-path machines and simple setup in the gym.",
+      "days": [
+        {
+          "dayOfWeek": "MONDAY",
+          "exercises": [
+            {
+              "exerciseId": "machine_chest_press",
+              "exerciseName": "Machine Chest Press",
+              "exerciseShortDescription": "Easy-to-repeat push machine.",
+              "setCount": 4,
+              "targetType": "REPS",
+              "targetReps": 12,
+              "restSeconds": 75,
+              "notes": "",
+              "warmUpSets": 1,
+              "progressiveOverload": true
+            },
+            {
+              "exerciseId": "lat_pulldown",
+              "exerciseName": "Lat Pulldown",
+              "exerciseShortDescription": "Main pulling movement in the machine template.",
+              "setCount": 4,
+              "targetType": "REPS",
+              "targetReps": 12,
+              "restSeconds": 75,
+              "notes": "",
+              "warmUpSets": 1,
+              "progressiveOverload": true
+            }
+          ]
+        },
+        {
+          "dayOfWeek": "WEDNESDAY",
+          "exercises": [
+            {
+              "exerciseId": "leg_press",
+              "exerciseName": "Leg Press",
+              "exerciseShortDescription": "Stable machine leg volume.",
+              "setCount": 4,
+              "targetType": "REPS",
+              "targetReps": 12,
+              "restSeconds": 90,
+              "notes": "",
+              "warmUpSets": 1,
+              "progressiveOverload": true
+            },
+            {
+              "exerciseId": "romanian_deadlift",
+              "exerciseName": "Romanian Deadlift",
+              "exerciseShortDescription": "Pair with leg press for posterior-chain balance.",
+              "setCount": 3,
+              "targetType": "REPS",
+              "targetReps": 10,
+              "restSeconds": 90,
+              "notes": "",
+              "warmUpSets": 1,
+              "progressiveOverload": true
+            }
+          ]
+        },
+        {
+          "dayOfWeek": "FRIDAY",
+          "exercises": [
+            {
+              "exerciseId": "shoulder_press",
+              "exerciseName": "Shoulder Press",
+              "exerciseShortDescription": "Keep a simple free-weight press in the week.",
+              "setCount": 3,
+              "targetType": "REPS",
+              "targetReps": 10,
+              "restSeconds": 75,
+              "notes": "",
+              "warmUpSets": 1,
+              "progressiveOverload": true
+            },
+            {
+              "exerciseId": "plank",
+              "exerciseName": "Plank",
+              "exerciseShortDescription": "Finish with trunk stability.",
+              "setCount": 3,
+              "targetType": "DURATION_SECONDS",
+              "targetDurationSeconds": 45,
+              "restSeconds": 45,
+              "notes": "",
+              "warmUpSets": 0,
+              "progressiveOverload": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

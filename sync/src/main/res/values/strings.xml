@@ -1,0 +1,36 @@
+<resources>
+    <string name="sync_notification_channel_name">同步与导出</string>
+    <string name="sync_notification_title">数据同步</string>
+    <string name="sync_notification_success_body">%1$d 条数据已同步完成</string>
+    <string name="sync_notification_partial_body">同步成功 %1$d 条，失败 %2$d 条</string>
+    <string name="sync_export_title">本地导出</string>
+    <string name="sync_export_success_body">%1$s 已导出成功</string>
+    <string name="sync_export_failed_body">%1$s 导出失败</string>
+
+    <string name="release_check_app_identity_title">应用身份</string>
+    <string name="release_check_app_identity_ready">已切换为闭测包名。</string>
+    <string name="release_check_app_identity_action">仍在使用占位包名，需要切换。</string>
+    <string name="release_check_icon_title">应用图标</string>
+    <string name="release_check_icon_ready">主图标和圆形图标已配置。</string>
+    <string name="release_check_icon_action">仍缺少完整的 launcher 图标配置。</string>
+    <string name="release_check_migration_title">数据库升级基线</string>
+    <string name="release_check_migration_ready">已建立从 v8 到当前闭测版本的安全升级路径。</string>
+    <string name="release_check_migration_action">还没有建立闭测基线后的安全升级路径。</string>
+    <string name="release_check_notification_title">通知权限</string>
+    <string name="release_check_notification_ready">同步和导出通知已可用。</string>
+    <string name="release_check_notification_not_required">当前系统版本不需要额外通知授权。</string>
+    <string name="release_check_notification_action">Android 13+ 仍未验证通知权限。</string>
+    <string name="release_check_sync_title">同步队列健康</string>
+    <string name="release_check_sync_ready">当前没有待处理或失败的同步项。</string>
+    <string name="release_check_sync_action">仍有待处理或失败的同步项需要处理。</string>
+    <string name="release_check_health_title">Health Connect 预览</string>
+    <string name="release_check_health_ready">Health Connect 只读预览已连通。</string>
+    <string name="release_check_health_permission">还需要授予 Health Connect 读取权限。</string>
+    <string name="release_check_health_unavailable">当前设备暂不支持 Health Connect。</string>
+    <string name="release_check_export_title">本地导出</string>
+    <string name="release_check_export_ready">至少完成过一次成功导出。</string>
+    <string name="release_check_export_action">闭测前请先完成一次成功导出。</string>
+    <string name="release_check_debug_title">闭测界面清理</string>
+    <string name="release_check_debug_ready">已移除明显的调试占位和无效入口。</string>
+    <string name="release_check_debug_action">仍存在明显的调试元素或无效入口。</string>
+</resources>

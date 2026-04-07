@@ -1,0 +1,46 @@
+<resources>
+    <string name="nav_home">Home</string>
+    <string name="nav_planner">Plan</string>
+    <string name="nav_workout">Workout</string>
+    <string name="nav_report">Report</string>
+    <string name="nav_profile">Profile</string>
+
+    <string name="label_training_goal_build_muscle">Build Muscle</string>
+    <string name="label_training_goal_lose_fat">Lose Fat</string>
+    <string name="label_training_goal_toning">Toning</string>
+    <string name="label_training_goal_performance">Performance</string>
+    <string name="label_training_goal_maintain">Maintain</string>
+
+    <string name="label_training_level_beginner">Beginner</string>
+    <string name="label_training_level_intermediate">Intermediate</string>
+    <string name="label_training_level_advanced">Advanced</string>
+
+    <string name="label_training_scene_gym">Gym</string>
+    <string name="label_training_scene_home">Home</string>
+    <string name="label_training_scene_hybrid">Hybrid</string>
+
+    <string name="label_gender_female">Female</string>
+    <string name="label_gender_male">Male</string>
+    <string name="label_gender_non_binary">Non-binary</string>
+    <string name="label_gender_prefer_not_to_say">Prefer not to say</string>
+
+    <string name="label_equipment_dumbbells">Dumbbells</string>
+    <string name="label_equipment_resistance_bands">Resistance Bands</string>
+    <string name="label_equipment_bench">Bench</string>
+    <string name="label_equipment_barbell">Barbell</string>
+    <string name="label_equipment_cardio_machine">Cardio Machine</string>
+
+    <string name="label_diet_high_protein">High Protein</string>
+    <string name="label_diet_vegetarian">Vegetarian</string>
+    <string name="label_diet_low_carb">Low Carb</string>
+    <string name="label_diet_lactose_free">Lactose Free</string>
+    <string name="label_diet_no_beef">No Beef</string>
+
+    <string name="label_dining_mode_home">Mostly Home Cooking</string>
+    <string name="label_dining_mode_eat_out">Mostly Eating Out</string>
+    <string name="label_dining_mode_mixed">Home and Eat Out</string>
+
+    <string name="label_cooking_effort_low">Keep It Easy</string>
+    <string name="label_cooking_effort_medium">Moderate Prep</string>
+    <string name="label_cooking_effort_high">Enjoy Cooking</string>
+</resources>

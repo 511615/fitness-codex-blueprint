@@ -1,0 +1,5 @@
+<resources>
+    <string name="state_loading_default_label">&#x6B63;&#x5728;&#x51C6;&#x5907;&#x5185;&#x5BB9;...</string>
+    <string name="state_loading_title">&#x8BF7;&#x7A0D;&#x7B49;&#xFF0C;&#x8BAD;&#x7EC3;&#x7A7A;&#x95F4;&#x6B63;&#x5728;&#x6574;&#x7406;</string>
+    <string name="state_card_badge">&#x7EE7;&#x7EED;&#x5411;&#x524D;</string>
+</resources>

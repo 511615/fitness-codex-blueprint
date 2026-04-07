@@ -1,0 +1,3229 @@
+{
+  "version": 5,
+  "foods": [
+    {
+      "id": "chicken_breast",
+      "name": "Chicken Breast",
+      "aliases": [
+        "grilled chicken"
+      ],
+      "category": "PROTEIN",
+      "tags": [
+        "HIGH_PROTEIN",
+        "LOW_FAT",
+        "QUICK_PREP",
+        "POST_WORKOUT"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 120.0,
+      "servingLabel": "120 g serving",
+      "caloriesPerServing": 198.0,
+      "proteinGrams": 37.0,
+      "carbohydrateGrams": 0.0,
+      "fatGrams": 4.2,
+      "imageAssetName": "img_catalog_food_protein",
+      "placeholderLabel": "Lean protein"
+    },
+    {
+      "id": "salmon",
+      "name": "Salmon",
+      "aliases": [
+        "salmon fillet"
+      ],
+      "category": "PROTEIN",
+      "tags": [
+        "HIGH_PROTEIN",
+        "LOW_SUGAR",
+        "POST_WORKOUT",
+        "EAT_OUT_FRIENDLY"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 100.0,
+      "servingLabel": "100 g serving",
+      "caloriesPerServing": 208.0,
+      "proteinGrams": 20.0,
+      "carbohydrateGrams": 0.0,
+      "fatGrams": 13.0,
+      "imageAssetName": "img_catalog_food_protein",
+      "placeholderLabel": "Omega protein"
+    },
+    {
+      "id": "tofu",
+      "name": "Firm Tofu",
+      "aliases": [
+        "bean curd"
+      ],
+      "category": "PROTEIN",
+      "tags": [
+        "VEGETARIAN",
+        "LACTOSE_FREE",
+        "QUICK_PREP",
+        "LOW_SUGAR"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER"
+      ],
+      "servingSizeGrams": 150.0,
+      "servingLabel": "150 g serving",
+      "caloriesPerServing": 114.0,
+      "proteinGrams": 12.0,
+      "carbohydrateGrams": 4.5,
+      "fatGrams": 5.7,
+      "imageAssetName": "img_catalog_food_protein",
+      "placeholderLabel": "Plant protein"
+    },
+    {
+      "id": "egg",
+      "name": "Egg",
+      "aliases": [
+        "whole egg"
+      ],
+      "category": "PROTEIN",
+      "tags": [
+        "HIGH_PROTEIN",
+        "QUICK_PREP",
+        "PORTABLE",
+        "LOW_SUGAR"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "MORNING_SNACK",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 50.0,
+      "servingLabel": "1 egg",
+      "caloriesPerServing": 72.0,
+      "proteinGrams": 6.3,
+      "carbohydrateGrams": 0.4,
+      "fatGrams": 5.0,
+      "imageAssetName": "img_catalog_food_protein",
+      "placeholderLabel": "Daily protein"
+    },
+    {
+      "id": "tuna_can",
+      "name": "Tuna Can",
+      "aliases": [
+        "canned tuna"
+      ],
+      "category": "PROTEIN",
+      "tags": [
+        "HIGH_PROTEIN",
+        "LOW_FAT",
+        "PORTABLE",
+        "QUICK_PREP"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "AFTERNOON_SNACK",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 100.0,
+      "servingLabel": "1 small can",
+      "caloriesPerServing": 116.0,
+      "proteinGrams": 26.0,
+      "carbohydrateGrams": 0.0,
+      "fatGrams": 1.0,
+      "imageAssetName": "img_catalog_food_protein",
+      "placeholderLabel": "Portable protein"
+    },
+    {
+      "id": "shrimp",
+      "name": "Shrimp",
+      "aliases": [
+        "peeled shrimp"
+      ],
+      "category": "PROTEIN",
+      "tags": [
+        "HIGH_PROTEIN",
+        "LOW_FAT",
+        "LOW_SUGAR",
+        "POST_WORKOUT"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 120.0,
+      "servingLabel": "120 g serving",
+      "caloriesPerServing": 118.0,
+      "proteinGrams": 25.0,
+      "carbohydrateGrams": 1.0,
+      "fatGrams": 1.5,
+      "imageAssetName": "img_catalog_food_protein",
+      "placeholderLabel": "Light seafood protein"
+    },
+    {
+      "id": "rice",
+      "name": "Cooked Rice",
+      "aliases": [
+        "white rice"
+      ],
+      "category": "CARBOHYDRATE",
+      "tags": [
+        "LOW_FAT",
+        "LOW_SUGAR",
+        "PRE_WORKOUT",
+        "POST_WORKOUT"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER",
+        "PRE_WORKOUT",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 150.0,
+      "servingLabel": "1 bowl",
+      "caloriesPerServing": 174.0,
+      "proteinGrams": 3.2,
+      "carbohydrateGrams": 38.4,
+      "fatGrams": 0.4,
+      "imageAssetName": "img_catalog_food_carb",
+      "placeholderLabel": "Base carb"
+    },
+    {
+      "id": "oats",
+      "name": "Oats",
+      "aliases": [
+        "rolled oats"
+      ],
+      "category": "CARBOHYDRATE",
+      "tags": [
+        "HIGH_FIBER",
+        "QUICK_PREP",
+        "PRE_WORKOUT",
+        "VEGETARIAN"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "PRE_WORKOUT",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 50.0,
+      "servingLabel": "50 g serving",
+      "caloriesPerServing": 190.0,
+      "proteinGrams": 6.7,
+      "carbohydrateGrams": 32.0,
+      "fatGrams": 3.5,
+      "imageAssetName": "img_catalog_food_carb",
+      "placeholderLabel": "Training carb"
+    },
+    {
+      "id": "sweet_potato",
+      "name": "Sweet Potato",
+      "aliases": [
+        "baked sweet potato"
+      ],
+      "category": "CARBOHYDRATE",
+      "tags": [
+        "HIGH_FIBER",
+        "LOW_FAT",
+        "PRE_WORKOUT",
+        "VEGETARIAN"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "LUNCH",
+        "PRE_WORKOUT"
+      ],
+      "servingSizeGrams": 180.0,
+      "servingLabel": "1 medium potato",
+      "caloriesPerServing": 155.0,
+      "proteinGrams": 2.8,
+      "carbohydrateGrams": 36.0,
+      "fatGrams": 0.2,
+      "imageAssetName": "img_catalog_food_carb",
+      "placeholderLabel": "Light carb"
+    },
+    {
+      "id": "whole_wheat_bread",
+      "name": "Whole Wheat Bread",
+      "aliases": [
+        "toast"
+      ],
+      "category": "CARBOHYDRATE",
+      "tags": [
+        "HIGH_FIBER",
+        "QUICK_PREP",
+        "PORTABLE",
+        "PRE_WORKOUT"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "MORNING_SNACK",
+        "PRE_WORKOUT"
+      ],
+      "servingSizeGrams": 60.0,
+      "servingLabel": "2 slices",
+      "caloriesPerServing": 148.0,
+      "proteinGrams": 6.0,
+      "carbohydrateGrams": 26.0,
+      "fatGrams": 2.2,
+      "imageAssetName": "img_catalog_food_carb",
+      "placeholderLabel": "Quick carb"
+    },
+    {
+      "id": "quinoa",
+      "name": "Quinoa",
+      "aliases": [
+        "cooked quinoa"
+      ],
+      "category": "CARBOHYDRATE",
+      "tags": [
+        "HIGH_FIBER",
+        "VEGETARIAN",
+        "LOW_SUGAR",
+        "POST_WORKOUT"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 150.0,
+      "servingLabel": "150 g serving",
+      "caloriesPerServing": 180.0,
+      "proteinGrams": 6.6,
+      "carbohydrateGrams": 31.0,
+      "fatGrams": 2.9,
+      "imageAssetName": "img_catalog_food_carb",
+      "placeholderLabel": "Balanced grain"
+    },
+    {
+      "id": "broccoli",
+      "name": "Broccoli",
+      "aliases": [
+        "steamed broccoli"
+      ],
+      "category": "VEGETABLE",
+      "tags": [
+        "HIGH_FIBER",
+        "LOW_FAT",
+        "LOW_SUGAR",
+        "VEGETARIAN"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER"
+      ],
+      "servingSizeGrams": 120.0,
+      "servingLabel": "120 g serving",
+      "caloriesPerServing": 41.0,
+      "proteinGrams": 3.4,
+      "carbohydrateGrams": 7.9,
+      "fatGrams": 0.5,
+      "imageAssetName": "img_catalog_food_vegetable",
+      "placeholderLabel": "High fiber veg"
+    },
+    {
+      "id": "spinach",
+      "name": "Spinach",
+      "aliases": [
+        "baby spinach"
+      ],
+      "category": "VEGETABLE",
+      "tags": [
+        "HIGH_FIBER",
+        "LOW_FAT",
+        "LOW_SUGAR",
+        "VEGETARIAN"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "LUNCH",
+        "DINNER"
+      ],
+      "servingSizeGrams": 100.0,
+      "servingLabel": "100 g serving",
+      "caloriesPerServing": 23.0,
+      "proteinGrams": 2.9,
+      "carbohydrateGrams": 3.6,
+      "fatGrams": 0.4,
+      "imageAssetName": "img_catalog_food_vegetable",
+      "placeholderLabel": "Leafy veg"
+    },
+    {
+      "id": "tomato",
+      "name": "Tomato",
+      "aliases": [
+        "fresh tomato"
+      ],
+      "category": "VEGETABLE",
+      "tags": [
+        "LOW_FAT",
+        "LOW_SUGAR",
+        "QUICK_PREP",
+        "VEGETARIAN"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "LUNCH",
+        "DINNER"
+      ],
+      "servingSizeGrams": 150.0,
+      "servingLabel": "150 g serving",
+      "caloriesPerServing": 27.0,
+      "proteinGrams": 1.3,
+      "carbohydrateGrams": 5.8,
+      "fatGrams": 0.3,
+      "imageAssetName": "img_catalog_food_vegetable",
+      "placeholderLabel": "Fresh veg"
+    },
+    {
+      "id": "mixed_salad",
+      "name": "Mixed Salad",
+      "aliases": [
+        "salad greens"
+      ],
+      "category": "VEGETABLE",
+      "tags": [
+        "HIGH_FIBER",
+        "LOW_FAT",
+        "QUICK_PREP",
+        "VEGETARIAN"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER"
+      ],
+      "servingSizeGrams": 100.0,
+      "servingLabel": "100 g serving",
+      "caloriesPerServing": 22.0,
+      "proteinGrams": 1.5,
+      "carbohydrateGrams": 3.8,
+      "fatGrams": 0.3,
+      "imageAssetName": "img_catalog_food_vegetable",
+      "placeholderLabel": "Salad base"
+    },
+    {
+      "id": "banana",
+      "name": "Banana",
+      "aliases": [
+        "ripe banana"
+      ],
+      "category": "FRUIT",
+      "tags": [
+        "QUICK_PREP",
+        "PORTABLE",
+        "PRE_WORKOUT",
+        "LOW_FAT"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "MORNING_SNACK",
+        "PRE_WORKOUT"
+      ],
+      "servingSizeGrams": 120.0,
+      "servingLabel": "1 banana",
+      "caloriesPerServing": 107.0,
+      "proteinGrams": 1.3,
+      "carbohydrateGrams": 27.0,
+      "fatGrams": 0.3,
+      "imageAssetName": "img_catalog_food_fruit",
+      "placeholderLabel": "Workout fruit"
+    },
+    {
+      "id": "apple",
+      "name": "Apple",
+      "aliases": [
+        "red apple"
+      ],
+      "category": "FRUIT",
+      "tags": [
+        "HIGH_FIBER",
+        "PORTABLE",
+        "QUICK_PREP",
+        "LOW_FAT"
+      ],
+      "recommendedMealSlots": [
+        "MORNING_SNACK",
+        "AFTERNOON_SNACK",
+        "PRE_WORKOUT"
+      ],
+      "servingSizeGrams": 180.0,
+      "servingLabel": "1 apple",
+      "caloriesPerServing": 95.0,
+      "proteinGrams": 0.5,
+      "carbohydrateGrams": 25.0,
+      "fatGrams": 0.3,
+      "imageAssetName": "img_catalog_food_fruit",
+      "placeholderLabel": "Daily fruit"
+    },
+    {
+      "id": "blueberries",
+      "name": "Blueberries",
+      "aliases": [
+        "fresh blueberries"
+      ],
+      "category": "FRUIT",
+      "tags": [
+        "HIGH_FIBER",
+        "LOW_FAT",
+        "QUICK_PREP",
+        "VEGETARIAN"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "MORNING_SNACK",
+        "AFTERNOON_SNACK"
+      ],
+      "servingSizeGrams": 100.0,
+      "servingLabel": "100 g serving",
+      "caloriesPerServing": 57.0,
+      "proteinGrams": 0.7,
+      "carbohydrateGrams": 14.5,
+      "fatGrams": 0.3,
+      "imageAssetName": "img_catalog_food_fruit",
+      "placeholderLabel": "Berry fruit"
+    },
+    {
+      "id": "greek_yogurt",
+      "name": "Greek Yogurt",
+      "aliases": [
+        "high protein yogurt"
+      ],
+      "category": "DAIRY",
+      "tags": [
+        "HIGH_PROTEIN",
+        "QUICK_PREP",
+        "POST_WORKOUT",
+        "LOW_SUGAR"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "AFTERNOON_SNACK",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 200.0,
+      "servingLabel": "200 g cup",
+      "caloriesPerServing": 146.0,
+      "proteinGrams": 20.0,
+      "carbohydrateGrams": 8.0,
+      "fatGrams": 4.0,
+      "imageAssetName": "img_catalog_food_dairy",
+      "placeholderLabel": "Protein dairy"
+    },
+    {
+      "id": "milk",
+      "name": "Low Fat Milk",
+      "aliases": [
+        "milk"
+      ],
+      "category": "DAIRY",
+      "tags": [
+        "HIGH_PROTEIN",
+        "QUICK_PREP",
+        "PRE_WORKOUT",
+        "POST_WORKOUT"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "PRE_WORKOUT",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 250.0,
+      "servingLabel": "250 ml glass",
+      "caloriesPerServing": 107.0,
+      "proteinGrams": 8.3,
+      "carbohydrateGrams": 12.0,
+      "fatGrams": 3.0,
+      "imageAssetName": "img_catalog_food_dairy",
+      "placeholderLabel": "Milk"
+    },
+    {
+      "id": "avocado",
+      "name": "Avocado",
+      "aliases": [
+        "half avocado"
+      ],
+      "category": "FAT_SOURCE",
+      "tags": [
+        "HIGH_FIBER",
+        "LOW_SUGAR",
+        "VEGETARIAN",
+        "QUICK_PREP"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "LUNCH",
+        "DINNER"
+      ],
+      "servingSizeGrams": 80.0,
+      "servingLabel": "Half avocado",
+      "caloriesPerServing": 128.0,
+      "proteinGrams": 1.6,
+      "carbohydrateGrams": 6.8,
+      "fatGrams": 11.8,
+      "imageAssetName": "img_catalog_food_fat",
+      "placeholderLabel": "Healthy fat"
+    },
+    {
+      "id": "almonds",
+      "name": "Almonds",
+      "aliases": [
+        "mixed nuts"
+      ],
+      "category": "FAT_SOURCE",
+      "tags": [
+        "PORTABLE",
+        "HIGH_FIBER",
+        "LOW_SUGAR",
+        "VEGETARIAN"
+      ],
+      "recommendedMealSlots": [
+        "MORNING_SNACK",
+        "AFTERNOON_SNACK"
+      ],
+      "servingSizeGrams": 25.0,
+      "servingLabel": "1 handful",
+      "caloriesPerServing": 145.0,
+      "proteinGrams": 5.3,
+      "carbohydrateGrams": 5.2,
+      "fatGrams": 12.5,
+      "imageAssetName": "img_catalog_food_fat",
+      "placeholderLabel": "Nut snack"
+    },
+    {
+      "id": "americano",
+      "name": "Americano",
+      "aliases": [
+        "black coffee"
+      ],
+      "category": "BEVERAGE",
+      "tags": [
+        "LOW_SUGAR",
+        "LOW_FAT",
+        "PRE_WORKOUT",
+        "QUICK_PREP"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "MORNING_SNACK",
+        "PRE_WORKOUT"
+      ],
+      "servingSizeGrams": 350.0,
+      "servingLabel": "350 ml cup",
+      "caloriesPerServing": 5.0,
+      "proteinGrams": 0.2,
+      "carbohydrateGrams": 0.5,
+      "fatGrams": 0.0,
+      "imageAssetName": "img_catalog_food_beverage",
+      "placeholderLabel": "Zero sugar drink"
+    },
+    {
+      "id": "protein_shake",
+      "name": "Protein Shake",
+      "aliases": [
+        "protein drink"
+      ],
+      "category": "BEVERAGE",
+      "tags": [
+        "HIGH_PROTEIN",
+        "PORTABLE",
+        "QUICK_PREP",
+        "POST_WORKOUT"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 300.0,
+      "servingLabel": "1 bottle",
+      "caloriesPerServing": 160.0,
+      "proteinGrams": 24.0,
+      "carbohydrateGrams": 8.0,
+      "fatGrams": 3.0,
+      "imageAssetName": "img_catalog_food_beverage",
+      "placeholderLabel": "Recovery drink"
+    },
+    {
+      "id": "trail_mix_bar",
+      "name": "Trail Mix Bar",
+      "aliases": [
+        "energy bar"
+      ],
+      "category": "SNACK",
+      "tags": [
+        "PORTABLE",
+        "QUICK_PREP",
+        "PRE_WORKOUT"
+      ],
+      "recommendedMealSlots": [
+        "MORNING_SNACK",
+        "AFTERNOON_SNACK",
+        "PRE_WORKOUT"
+      ],
+      "servingSizeGrams": 40.0,
+      "servingLabel": "1 bar",
+      "caloriesPerServing": 168.0,
+      "proteinGrams": 5.0,
+      "carbohydrateGrams": 22.0,
+      "fatGrams": 6.0,
+      "imageAssetName": "img_catalog_food_snack",
+      "placeholderLabel": "Snack"
+    },
+    {
+      "id": "rice_cake_pack",
+      "name": "Rice Cake Pack",
+      "aliases": [
+        "plain rice cakes"
+      ],
+      "category": "SNACK",
+      "tags": [
+        "LOW_FAT",
+        "PORTABLE",
+        "PRE_WORKOUT",
+        "QUICK_PREP"
+      ],
+      "recommendedMealSlots": [
+        "MORNING_SNACK",
+        "AFTERNOON_SNACK",
+        "PRE_WORKOUT"
+      ],
+      "servingSizeGrams": 18.0,
+      "servingLabel": "2 rice cakes",
+      "caloriesPerServing": 70.0,
+      "proteinGrams": 1.4,
+      "carbohydrateGrams": 15.0,
+      "fatGrams": 0.5,
+      "imageAssetName": "img_catalog_food_snack",
+      "placeholderLabel": "Light carb snack"
+    },
+    {
+      "id": "chicken_rice_box",
+      "name": "Chicken Rice Box",
+      "aliases": [
+        "meal prep box"
+      ],
+      "category": "READY_MEAL",
+      "tags": [
+        "HIGH_PROTEIN",
+        "POST_WORKOUT",
+        "QUICK_PREP",
+        "EAT_OUT_FRIENDLY"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 420.0,
+      "servingLabel": "1 box",
+      "caloriesPerServing": 512.0,
+      "proteinGrams": 38.0,
+      "carbohydrateGrams": 52.0,
+      "fatGrams": 16.0,
+      "imageAssetName": "img_catalog_food_meal",
+      "placeholderLabel": "Ready meal"
+    },
+    {
+      "id": "salmon_poke_bowl",
+      "name": "Salmon Poke Bowl",
+      "aliases": [
+        "poke bowl"
+      ],
+      "category": "READY_MEAL",
+      "tags": [
+        "HIGH_PROTEIN",
+        "EAT_OUT_FRIENDLY",
+        "POST_WORKOUT"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 380.0,
+      "servingLabel": "1 bowl",
+      "caloriesPerServing": 486.0,
+      "proteinGrams": 28.0,
+      "carbohydrateGrams": 46.0,
+      "fatGrams": 20.0,
+      "imageAssetName": "img_catalog_food_meal",
+      "placeholderLabel": "Balanced meal"
+    },
+    {
+      "id": "yogurt_oat_parfait",
+      "name": "Yogurt Oat Parfait",
+      "aliases": [
+        "overnight oat cup"
+      ],
+      "category": "READY_MEAL",
+      "tags": [
+        "HIGH_PROTEIN",
+        "QUICK_PREP",
+        "PRE_WORKOUT",
+        "PORTABLE"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "MORNING_SNACK",
+        "PRE_WORKOUT"
+      ],
+      "servingSizeGrams": 300.0,
+      "servingLabel": "1 cup",
+      "caloriesPerServing": 342.0,
+      "proteinGrams": 24.0,
+      "carbohydrateGrams": 39.0,
+      "fatGrams": 9.0,
+      "imageAssetName": "img_catalog_food_meal",
+      "placeholderLabel": "Portable breakfast"
+    },
+    {
+      "id": "tofu_quinoa_bowl",
+      "name": "Tofu Quinoa Bowl",
+      "aliases": [
+        "veggie protein bowl"
+      ],
+      "category": "READY_MEAL",
+      "tags": [
+        "VEGETARIAN",
+        "HIGH_FIBER",
+        "LACTOSE_FREE",
+        "POST_WORKOUT"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 400.0,
+      "servingLabel": "1 bowl",
+      "caloriesPerServing": 468.0,
+      "proteinGrams": 24.0,
+      "carbohydrateGrams": 48.0,
+      "fatGrams": 18.0,
+      "imageAssetName": "img_catalog_food_meal",
+      "placeholderLabel": "Plant based meal"
+    },
+    {
+      "id": "pork_tenderloin",
+      "name": {
+        "en": "Pork Tenderloin",
+        "zh": "\u732a\u91cc\u810a"
+      },
+      "aliases": [
+        "pork tenderloin"
+      ],
+      "category": "PROTEIN",
+      "tags": [
+        "HIGH_PROTEIN",
+        "LOW_FAT",
+        "QUICK_PREP",
+        "POST_WORKOUT"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 120.0,
+      "servingLabel": {
+        "en": "120 g serving",
+        "zh": "120 \u514b\u4e00\u4efd"
+      },
+      "caloriesPerServing": 165.0,
+      "proteinGrams": 31.0,
+      "carbohydrateGrams": 0.0,
+      "fatGrams": 3.6,
+      "imageAssetName": "img_catalog_food_protein",
+      "placeholderLabel": {
+        "en": "Lean protein",
+        "zh": "\u4f18\u8d28\u86cb\u767d"
+      }
+    },
+    {
+      "id": "turkey_breast_slices",
+      "name": {
+        "en": "Turkey Breast Slices",
+        "zh": "\u706b\u9e21\u80f8\u8089\u7247"
+      },
+      "aliases": [
+        "turkey breast slices"
+      ],
+      "category": "PROTEIN",
+      "tags": [
+        "HIGH_PROTEIN",
+        "LOW_FAT",
+        "PORTABLE",
+        "QUICK_PREP"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "LUNCH",
+        "AFTERNOON_SNACK"
+      ],
+      "servingSizeGrams": 100.0,
+      "servingLabel": {
+        "en": "100 g pack",
+        "zh": "100 \u514b\u4e00\u5305"
+      },
+      "caloriesPerServing": 110.0,
+      "proteinGrams": 22.0,
+      "carbohydrateGrams": 2.0,
+      "fatGrams": 1.0,
+      "imageAssetName": "img_catalog_food_protein",
+      "placeholderLabel": {
+        "en": "Lean protein",
+        "zh": "\u4f18\u8d28\u86cb\u767d"
+      }
+    },
+    {
+      "id": "lean_ground_beef",
+      "name": {
+        "en": "Lean Ground Beef",
+        "zh": "\u7626\u725b\u8089\u672b"
+      },
+      "aliases": [
+        "lean ground beef"
+      ],
+      "category": "PROTEIN",
+      "tags": [
+        "HIGH_PROTEIN",
+        "QUICK_PREP",
+        "POST_WORKOUT"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 120.0,
+      "servingLabel": {
+        "en": "120 g cooked",
+        "zh": "120 \u514b\u719f\u91cd"
+      },
+      "caloriesPerServing": 228.0,
+      "proteinGrams": 27.0,
+      "carbohydrateGrams": 0.0,
+      "fatGrams": 13.0,
+      "imageAssetName": "img_catalog_food_protein",
+      "placeholderLabel": {
+        "en": "Lean protein",
+        "zh": "\u4f18\u8d28\u86cb\u767d"
+      }
+    },
+    {
+      "id": "lean_beef_steak",
+      "name": {
+        "en": "Lean Beef Steak",
+        "zh": "\u7626\u725b\u6392"
+      },
+      "aliases": [
+        "lean beef steak"
+      ],
+      "category": "PROTEIN",
+      "tags": [
+        "HIGH_PROTEIN",
+        "POST_WORKOUT",
+        "EAT_OUT_FRIENDLY"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 120.0,
+      "servingLabel": {
+        "en": "120 g steak",
+        "zh": "120 \u514b\u725b\u6392"
+      },
+      "caloriesPerServing": 210.0,
+      "proteinGrams": 30.0,
+      "carbohydrateGrams": 0.0,
+      "fatGrams": 9.0,
+      "imageAssetName": "img_catalog_food_protein",
+      "placeholderLabel": {
+        "en": "Lean protein",
+        "zh": "\u4f18\u8d28\u86cb\u767d"
+      }
+    },
+    {
+      "id": "cod_fillet",
+      "name": {
+        "en": "Cod Fillet",
+        "zh": "\u9cd5\u9c7c\u6392"
+      },
+      "aliases": [
+        "cod fillet"
+      ],
+      "category": "PROTEIN",
+      "tags": [
+        "HIGH_PROTEIN",
+        "LOW_FAT",
+        "QUICK_PREP"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 150.0,
+      "servingLabel": {
+        "en": "150 g fillet",
+        "zh": "150 \u514b\u9c7c\u6392"
+      },
+      "caloriesPerServing": 135.0,
+      "proteinGrams": 30.0,
+      "carbohydrateGrams": 0.0,
+      "fatGrams": 1.0,
+      "imageAssetName": "img_catalog_food_protein",
+      "placeholderLabel": {
+        "en": "Lean protein",
+        "zh": "\u4f18\u8d28\u86cb\u767d"
+      }
+    },
+    {
+      "id": "tuna_pouch",
+      "name": {
+        "en": "Tuna Pouch",
+        "zh": "\u5373\u98df\u91d1\u67aa\u9c7c\u888b"
+      },
+      "aliases": [
+        "tuna pouch"
+      ],
+      "category": "PROTEIN",
+      "tags": [
+        "HIGH_PROTEIN",
+        "LOW_FAT",
+        "PORTABLE",
+        "QUICK_PREP"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "AFTERNOON_SNACK",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 100.0,
+      "servingLabel": {
+        "en": "100 g pouch",
+        "zh": "100 \u514b\u4e00\u888b"
+      },
+      "caloriesPerServing": 116.0,
+      "proteinGrams": 25.0,
+      "carbohydrateGrams": 0.0,
+      "fatGrams": 1.0,
+      "imageAssetName": "img_catalog_food_protein",
+      "placeholderLabel": {
+        "en": "Lean protein",
+        "zh": "\u4f18\u8d28\u86cb\u767d"
+      }
+    },
+    {
+      "id": "turkey_meatballs",
+      "name": {
+        "en": "Turkey Meatballs",
+        "zh": "\u706b\u9e21\u8089\u4e38"
+      },
+      "aliases": [
+        "turkey meatballs"
+      ],
+      "category": "PROTEIN",
+      "tags": [
+        "HIGH_PROTEIN",
+        "QUICK_PREP"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER"
+      ],
+      "servingSizeGrams": 140.0,
+      "servingLabel": {
+        "en": "140 g serving",
+        "zh": "140 \u514b\u4e00\u4efd"
+      },
+      "caloriesPerServing": 220.0,
+      "proteinGrams": 28.0,
+      "carbohydrateGrams": 8.0,
+      "fatGrams": 8.0,
+      "imageAssetName": "img_catalog_food_protein",
+      "placeholderLabel": {
+        "en": "Lean protein",
+        "zh": "\u4f18\u8d28\u86cb\u767d"
+      }
+    },
+    {
+      "id": "seitan",
+      "name": {
+        "en": "Seitan",
+        "zh": "\u8d5b\u5766\u9762\u7b4b"
+      },
+      "aliases": [
+        "seitan"
+      ],
+      "category": "PROTEIN",
+      "tags": [
+        "HIGH_PROTEIN",
+        "VEGETARIAN",
+        "LOW_FAT"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 100.0,
+      "servingLabel": {
+        "en": "100 g serving",
+        "zh": "100 \u514b\u4e00\u4efd"
+      },
+      "caloriesPerServing": 140.0,
+      "proteinGrams": 24.0,
+      "carbohydrateGrams": 6.0,
+      "fatGrams": 2.0,
+      "imageAssetName": "img_catalog_food_protein",
+      "placeholderLabel": {
+        "en": "Lean protein",
+        "zh": "\u4f18\u8d28\u86cb\u767d"
+      }
+    },
+    {
+      "id": "edamame",
+      "name": {
+        "en": "Edamame",
+        "zh": "\u6bdb\u8c46"
+      },
+      "aliases": [
+        "edamame"
+      ],
+      "category": "PROTEIN",
+      "tags": [
+        "HIGH_PROTEIN",
+        "HIGH_FIBER",
+        "VEGETARIAN",
+        "QUICK_PREP"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "AFTERNOON_SNACK",
+        "DINNER"
+      ],
+      "servingSizeGrams": 100.0,
+      "servingLabel": {
+        "en": "100 g serving",
+        "zh": "100 \u514b\u4e00\u4efd"
+      },
+      "caloriesPerServing": 122.0,
+      "proteinGrams": 11.0,
+      "carbohydrateGrams": 9.0,
+      "fatGrams": 5.0,
+      "imageAssetName": "img_catalog_food_protein",
+      "placeholderLabel": {
+        "en": "Lean protein",
+        "zh": "\u4f18\u8d28\u86cb\u767d"
+      }
+    },
+    {
+      "id": "tempeh",
+      "name": {
+        "en": "Tempeh",
+        "zh": "\u5929\u8d1d"
+      },
+      "aliases": [
+        "tempeh"
+      ],
+      "category": "PROTEIN",
+      "tags": [
+        "HIGH_PROTEIN",
+        "HIGH_FIBER",
+        "VEGETARIAN"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER"
+      ],
+      "servingSizeGrams": 100.0,
+      "servingLabel": {
+        "en": "100 g serving",
+        "zh": "100 \u514b\u4e00\u4efd"
+      },
+      "caloriesPerServing": 193.0,
+      "proteinGrams": 20.0,
+      "carbohydrateGrams": 9.0,
+      "fatGrams": 11.0,
+      "imageAssetName": "img_catalog_food_protein",
+      "placeholderLabel": {
+        "en": "Lean protein",
+        "zh": "\u4f18\u8d28\u86cb\u767d"
+      }
+    },
+    {
+      "id": "egg_whites",
+      "name": {
+        "en": "Egg Whites",
+        "zh": "\u86cb\u6e05"
+      },
+      "aliases": [
+        "egg whites"
+      ],
+      "category": "PROTEIN",
+      "tags": [
+        "HIGH_PROTEIN",
+        "LOW_FAT",
+        "QUICK_PREP"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 120.0,
+      "servingLabel": {
+        "en": "120 g serving",
+        "zh": "120 \u514b\u4e00\u4efd"
+      },
+      "caloriesPerServing": 62.0,
+      "proteinGrams": 13.0,
+      "carbohydrateGrams": 1.0,
+      "fatGrams": 0.2,
+      "imageAssetName": "img_catalog_food_protein",
+      "placeholderLabel": {
+        "en": "Lean protein",
+        "zh": "\u4f18\u8d28\u86cb\u767d"
+      }
+    },
+    {
+      "id": "deli_chicken_slices",
+      "name": {
+        "en": "Deli Chicken Slices",
+        "zh": "\u5373\u98df\u9e21\u80f8\u5207\u7247"
+      },
+      "aliases": [
+        "deli chicken slices"
+      ],
+      "category": "PROTEIN",
+      "tags": [
+        "HIGH_PROTEIN",
+        "LOW_FAT",
+        "PORTABLE",
+        "QUICK_PREP"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "LUNCH",
+        "AFTERNOON_SNACK"
+      ],
+      "servingSizeGrams": 90.0,
+      "servingLabel": {
+        "en": "90 g pack",
+        "zh": "90 \u514b\u4e00\u5305"
+      },
+      "caloriesPerServing": 95.0,
+      "proteinGrams": 18.0,
+      "carbohydrateGrams": 2.0,
+      "fatGrams": 1.5,
+      "imageAssetName": "img_catalog_food_protein",
+      "placeholderLabel": {
+        "en": "Lean protein",
+        "zh": "\u4f18\u8d28\u86cb\u767d"
+      }
+    },
+    {
+      "id": "jasmine_rice",
+      "name": {
+        "en": "Jasmine Rice",
+        "zh": "\u8309\u8389\u9999\u7c73\u996d"
+      },
+      "aliases": [
+        "jasmine rice"
+      ],
+      "category": "CARBOHYDRATE",
+      "tags": [
+        "LOW_FAT",
+        "QUICK_PREP",
+        "POST_WORKOUT"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 150.0,
+      "servingLabel": {
+        "en": "150 g cooked",
+        "zh": "150 \u514b\u719f\u996d"
+      },
+      "caloriesPerServing": 195.0,
+      "proteinGrams": 3.7,
+      "carbohydrateGrams": 43.0,
+      "fatGrams": 0.4,
+      "imageAssetName": "img_catalog_food_carb",
+      "placeholderLabel": {
+        "en": "Training carb",
+        "zh": "\u8bad\u7ec3\u4e3b\u98df"
+      }
+    },
+    {
+      "id": "brown_rice",
+      "name": {
+        "en": "Brown Rice",
+        "zh": "\u7cd9\u7c73\u996d"
+      },
+      "aliases": [
+        "brown rice"
+      ],
+      "category": "CARBOHYDRATE",
+      "tags": [
+        "HIGH_FIBER",
+        "LOW_FAT",
+        "QUICK_PREP"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER"
+      ],
+      "servingSizeGrams": 150.0,
+      "servingLabel": {
+        "en": "150 g cooked",
+        "zh": "150 \u514b\u719f\u996d"
+      },
+      "caloriesPerServing": 168.0,
+      "proteinGrams": 3.9,
+      "carbohydrateGrams": 35.0,
+      "fatGrams": 1.4,
+      "imageAssetName": "img_catalog_food_carb",
+      "placeholderLabel": {
+        "en": "Training carb",
+        "zh": "\u8bad\u7ec3\u4e3b\u98df"
+      }
+    },
+    {
+      "id": "rice_noodles",
+      "name": {
+        "en": "Rice Noodles",
+        "zh": "\u7c73\u7c89"
+      },
+      "aliases": [
+        "rice noodles"
+      ],
+      "category": "CARBOHYDRATE",
+      "tags": [
+        "LOW_FAT",
+        "QUICK_PREP",
+        "PRE_WORKOUT"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER",
+        "PRE_WORKOUT"
+      ],
+      "servingSizeGrams": 150.0,
+      "servingLabel": {
+        "en": "150 g cooked",
+        "zh": "150 \u514b\u719f\u91cd"
+      },
+      "caloriesPerServing": 174.0,
+      "proteinGrams": 3.0,
+      "carbohydrateGrams": 39.0,
+      "fatGrams": 0.4,
+      "imageAssetName": "img_catalog_food_carb",
+      "placeholderLabel": {
+        "en": "Training carb",
+        "zh": "\u8bad\u7ec3\u4e3b\u98df"
+      }
+    },
+    {
+      "id": "whole_wheat_pasta",
+      "name": {
+        "en": "Whole Wheat Pasta",
+        "zh": "\u5168\u9ea6\u610f\u9762"
+      },
+      "aliases": [
+        "whole wheat pasta"
+      ],
+      "category": "CARBOHYDRATE",
+      "tags": [
+        "HIGH_FIBER",
+        "LOW_FAT",
+        "QUICK_PREP"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 140.0,
+      "servingLabel": {
+        "en": "140 g cooked",
+        "zh": "140 \u514b\u719f\u91cd"
+      },
+      "caloriesPerServing": 215.0,
+      "proteinGrams": 8.0,
+      "carbohydrateGrams": 41.0,
+      "fatGrams": 1.3,
+      "imageAssetName": "img_catalog_food_carb",
+      "placeholderLabel": {
+        "en": "Training carb",
+        "zh": "\u8bad\u7ec3\u4e3b\u98df"
+      }
+    },
+    {
+      "id": "corn_kernels",
+      "name": {
+        "en": "Corn Kernels",
+        "zh": "\u7389\u7c73\u7c92"
+      },
+      "aliases": [
+        "corn kernels"
+      ],
+      "category": "CARBOHYDRATE",
+      "tags": [
+        "HIGH_FIBER",
+        "LOW_FAT",
+        "QUICK_PREP"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "AFTERNOON_SNACK",
+        "DINNER"
+      ],
+      "servingSizeGrams": 120.0,
+      "servingLabel": {
+        "en": "120 g serving",
+        "zh": "120 \u514b\u4e00\u4efd"
+      },
+      "caloriesPerServing": 103.0,
+      "proteinGrams": 3.6,
+      "carbohydrateGrams": 22.0,
+      "fatGrams": 1.5,
+      "imageAssetName": "img_catalog_food_carb",
+      "placeholderLabel": {
+        "en": "Training carb",
+        "zh": "\u8bad\u7ec3\u4e3b\u98df"
+      }
+    },
+    {
+      "id": "bagel",
+      "name": {
+        "en": "Bagel",
+        "zh": "\u8d1d\u679c"
+      },
+      "aliases": [
+        "bagel"
+      ],
+      "category": "CARBOHYDRATE",
+      "tags": [
+        "PORTABLE",
+        "PRE_WORKOUT",
+        "QUICK_PREP"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "PRE_WORKOUT"
+      ],
+      "servingSizeGrams": 95.0,
+      "servingLabel": {
+        "en": "1 bagel",
+        "zh": "1 \u4e2a\u8d1d\u679c"
+      },
+      "caloriesPerServing": 250.0,
+      "proteinGrams": 10.0,
+      "carbohydrateGrams": 49.0,
+      "fatGrams": 1.8,
+      "imageAssetName": "img_catalog_food_carb",
+      "placeholderLabel": {
+        "en": "Training carb",
+        "zh": "\u8bad\u7ec3\u4e3b\u98df"
+      }
+    },
+    {
+      "id": "tortilla_wrap",
+      "name": {
+        "en": "Tortilla Wrap",
+        "zh": "\u7389\u7c73\u997c\u5377\u76ae"
+      },
+      "aliases": [
+        "tortilla wrap"
+      ],
+      "category": "CARBOHYDRATE",
+      "tags": [
+        "PORTABLE",
+        "QUICK_PREP"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER"
+      ],
+      "servingSizeGrams": 70.0,
+      "servingLabel": {
+        "en": "1 wrap",
+        "zh": "1 \u5f20\u5377\u997c\u76ae"
+      },
+      "caloriesPerServing": 210.0,
+      "proteinGrams": 6.0,
+      "carbohydrateGrams": 34.0,
+      "fatGrams": 6.0,
+      "imageAssetName": "img_catalog_food_carb",
+      "placeholderLabel": {
+        "en": "Training carb",
+        "zh": "\u8bad\u7ec3\u4e3b\u98df"
+      }
+    },
+    {
+      "id": "couscous",
+      "name": {
+        "en": "Couscous",
+        "zh": "\u5e93\u65af\u5e93\u65af"
+      },
+      "aliases": [
+        "couscous"
+      ],
+      "category": "CARBOHYDRATE",
+      "tags": [
+        "QUICK_PREP",
+        "LOW_FAT"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER"
+      ],
+      "servingSizeGrams": 140.0,
+      "servingLabel": {
+        "en": "140 g cooked",
+        "zh": "140 \u514b\u719f\u91cd"
+      },
+      "caloriesPerServing": 157.0,
+      "proteinGrams": 5.3,
+      "carbohydrateGrams": 32.0,
+      "fatGrams": 0.3,
+      "imageAssetName": "img_catalog_food_carb",
+      "placeholderLabel": {
+        "en": "Training carb",
+        "zh": "\u8bad\u7ec3\u4e3b\u98df"
+      }
+    },
+    {
+      "id": "granola",
+      "name": {
+        "en": "Granola",
+        "zh": "\u683c\u5170\u8bfa\u62c9\u9ea6\u7247"
+      },
+      "aliases": [
+        "granola"
+      ],
+      "category": "CARBOHYDRATE",
+      "tags": [
+        "PORTABLE",
+        "PRE_WORKOUT"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "MORNING_SNACK",
+        "PRE_WORKOUT"
+      ],
+      "servingSizeGrams": 55.0,
+      "servingLabel": {
+        "en": "55 g serving",
+        "zh": "55 \u514b\u4e00\u4efd"
+      },
+      "caloriesPerServing": 240.0,
+      "proteinGrams": 6.0,
+      "carbohydrateGrams": 34.0,
+      "fatGrams": 8.0,
+      "imageAssetName": "img_catalog_food_carb",
+      "placeholderLabel": {
+        "en": "Training carb",
+        "zh": "\u8bad\u7ec3\u4e3b\u98df"
+      }
+    },
+    {
+      "id": "mashed_potato",
+      "name": {
+        "en": "Mashed Potato",
+        "zh": "\u571f\u8c46\u6ce5"
+      },
+      "aliases": [
+        "mashed potato"
+      ],
+      "category": "CARBOHYDRATE",
+      "tags": [
+        "LOW_FAT",
+        "QUICK_PREP"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 180.0,
+      "servingLabel": {
+        "en": "180 g serving",
+        "zh": "180 \u514b\u4e00\u4efd"
+      },
+      "caloriesPerServing": 150.0,
+      "proteinGrams": 3.5,
+      "carbohydrateGrams": 30.0,
+      "fatGrams": 1.5,
+      "imageAssetName": "img_catalog_food_carb",
+      "placeholderLabel": {
+        "en": "Training carb",
+        "zh": "\u8bad\u7ec3\u4e3b\u98df"
+      }
+    },
+    {
+      "id": "asparagus",
+      "name": {
+        "en": "Asparagus",
+        "zh": "\u82a6\u7b0b"
+      },
+      "aliases": [
+        "asparagus"
+      ],
+      "category": "VEGETABLE",
+      "tags": [
+        "HIGH_FIBER",
+        "LOW_FAT",
+        "QUICK_PREP",
+        "VEGETARIAN"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER"
+      ],
+      "servingSizeGrams": 100.0,
+      "servingLabel": {
+        "en": "100 g serving",
+        "zh": "100 \u514b\u4e00\u4efd"
+      },
+      "caloriesPerServing": 22.0,
+      "proteinGrams": 2.4,
+      "carbohydrateGrams": 4.1,
+      "fatGrams": 0.2,
+      "imageAssetName": "img_catalog_food_vegetable",
+      "placeholderLabel": {
+        "en": "Fresh veg",
+        "zh": "\u65b0\u9c9c\u852c\u83dc"
+      }
+    },
+    {
+      "id": "bell_peppers",
+      "name": {
+        "en": "Bell Peppers",
+        "zh": "\u5f69\u6912"
+      },
+      "aliases": [
+        "bell peppers"
+      ],
+      "category": "VEGETABLE",
+      "tags": [
+        "HIGH_FIBER",
+        "LOW_FAT",
+        "QUICK_PREP",
+        "VEGETARIAN"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "AFTERNOON_SNACK",
+        "DINNER"
+      ],
+      "servingSizeGrams": 120.0,
+      "servingLabel": {
+        "en": "120 g serving",
+        "zh": "120 \u514b\u4e00\u4efd"
+      },
+      "caloriesPerServing": 31.0,
+      "proteinGrams": 1.0,
+      "carbohydrateGrams": 7.0,
+      "fatGrams": 0.3,
+      "imageAssetName": "img_catalog_food_vegetable",
+      "placeholderLabel": {
+        "en": "Fresh veg",
+        "zh": "\u65b0\u9c9c\u852c\u83dc"
+      }
+    },
+    {
+      "id": "cucumber",
+      "name": {
+        "en": "Cucumber",
+        "zh": "\u9ec4\u74dc"
+      },
+      "aliases": [
+        "cucumber"
+      ],
+      "category": "VEGETABLE",
+      "tags": [
+        "LOW_FAT",
+        "LOW_SUGAR",
+        "QUICK_PREP",
+        "VEGETARIAN"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "AFTERNOON_SNACK",
+        "DINNER"
+      ],
+      "servingSizeGrams": 150.0,
+      "servingLabel": {
+        "en": "150 g serving",
+        "zh": "150 \u514b\u4e00\u4efd"
+      },
+      "caloriesPerServing": 24.0,
+      "proteinGrams": 1.0,
+      "carbohydrateGrams": 5.0,
+      "fatGrams": 0.2,
+      "imageAssetName": "img_catalog_food_vegetable",
+      "placeholderLabel": {
+        "en": "Fresh veg",
+        "zh": "\u65b0\u9c9c\u852c\u83dc"
+      }
+    },
+    {
+      "id": "carrots",
+      "name": {
+        "en": "Carrots",
+        "zh": "\u80e1\u841d\u535c"
+      },
+      "aliases": [
+        "carrots"
+      ],
+      "category": "VEGETABLE",
+      "tags": [
+        "HIGH_FIBER",
+        "LOW_FAT",
+        "PORTABLE",
+        "VEGETARIAN"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "AFTERNOON_SNACK",
+        "DINNER"
+      ],
+      "servingSizeGrams": 120.0,
+      "servingLabel": {
+        "en": "120 g serving",
+        "zh": "120 \u514b\u4e00\u4efd"
+      },
+      "caloriesPerServing": 49.0,
+      "proteinGrams": 1.1,
+      "carbohydrateGrams": 11.5,
+      "fatGrams": 0.2,
+      "imageAssetName": "img_catalog_food_vegetable",
+      "placeholderLabel": {
+        "en": "Fresh veg",
+        "zh": "\u65b0\u9c9c\u852c\u83dc"
+      }
+    },
+    {
+      "id": "mushrooms",
+      "name": {
+        "en": "Mushrooms",
+        "zh": "\u8611\u83c7"
+      },
+      "aliases": [
+        "mushrooms"
+      ],
+      "category": "VEGETABLE",
+      "tags": [
+        "LOW_FAT",
+        "LOW_SUGAR",
+        "QUICK_PREP",
+        "VEGETARIAN"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER"
+      ],
+      "servingSizeGrams": 120.0,
+      "servingLabel": {
+        "en": "120 g serving",
+        "zh": "120 \u514b\u4e00\u4efd"
+      },
+      "caloriesPerServing": 27.0,
+      "proteinGrams": 3.7,
+      "carbohydrateGrams": 4.0,
+      "fatGrams": 0.4,
+      "imageAssetName": "img_catalog_food_vegetable",
+      "placeholderLabel": {
+        "en": "Fresh veg",
+        "zh": "\u65b0\u9c9c\u852c\u83dc"
+      }
+    },
+    {
+      "id": "bok_choy",
+      "name": {
+        "en": "Bok Choy",
+        "zh": "\u4e0a\u6d77\u9752"
+      },
+      "aliases": [
+        "bok choy"
+      ],
+      "category": "VEGETABLE",
+      "tags": [
+        "LOW_FAT",
+        "LOW_SUGAR",
+        "QUICK_PREP",
+        "VEGETARIAN"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER"
+      ],
+      "servingSizeGrams": 120.0,
+      "servingLabel": {
+        "en": "120 g serving",
+        "zh": "120 \u514b\u4e00\u4efd"
+      },
+      "caloriesPerServing": 16.0,
+      "proteinGrams": 1.8,
+      "carbohydrateGrams": 2.2,
+      "fatGrams": 0.2,
+      "imageAssetName": "img_catalog_food_vegetable",
+      "placeholderLabel": {
+        "en": "Fresh veg",
+        "zh": "\u65b0\u9c9c\u852c\u83dc"
+      }
+    },
+    {
+      "id": "cauliflower",
+      "name": {
+        "en": "Cauliflower",
+        "zh": "\u82b1\u6930\u83dc"
+      },
+      "aliases": [
+        "cauliflower"
+      ],
+      "category": "VEGETABLE",
+      "tags": [
+        "HIGH_FIBER",
+        "LOW_FAT",
+        "LOW_SUGAR",
+        "VEGETARIAN"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER"
+      ],
+      "servingSizeGrams": 120.0,
+      "servingLabel": {
+        "en": "120 g serving",
+        "zh": "120 \u514b\u4e00\u4efd"
+      },
+      "caloriesPerServing": 30.0,
+      "proteinGrams": 2.3,
+      "carbohydrateGrams": 5.8,
+      "fatGrams": 0.3,
+      "imageAssetName": "img_catalog_food_vegetable",
+      "placeholderLabel": {
+        "en": "Fresh veg",
+        "zh": "\u65b0\u9c9c\u852c\u83dc"
+      }
+    },
+    {
+      "id": "green_beans",
+      "name": {
+        "en": "Green Beans",
+        "zh": "\u56db\u5b63\u8c46"
+      },
+      "aliases": [
+        "green beans"
+      ],
+      "category": "VEGETABLE",
+      "tags": [
+        "HIGH_FIBER",
+        "LOW_FAT",
+        "QUICK_PREP",
+        "VEGETARIAN"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER"
+      ],
+      "servingSizeGrams": 120.0,
+      "servingLabel": {
+        "en": "120 g serving",
+        "zh": "120 \u514b\u4e00\u4efd"
+      },
+      "caloriesPerServing": 37.0,
+      "proteinGrams": 2.0,
+      "carbohydrateGrams": 8.2,
+      "fatGrams": 0.2,
+      "imageAssetName": "img_catalog_food_vegetable",
+      "placeholderLabel": {
+        "en": "Fresh veg",
+        "zh": "\u65b0\u9c9c\u852c\u83dc"
+      }
+    },
+    {
+      "id": "orange",
+      "name": {
+        "en": "Orange",
+        "zh": "\u6a59\u5b50"
+      },
+      "aliases": [
+        "orange"
+      ],
+      "category": "FRUIT",
+      "tags": [
+        "HIGH_FIBER",
+        "LOW_FAT",
+        "PRE_WORKOUT",
+        "PORTABLE"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "MORNING_SNACK",
+        "PRE_WORKOUT"
+      ],
+      "servingSizeGrams": 180.0,
+      "servingLabel": {
+        "en": "1 orange",
+        "zh": "1 \u4e2a\u6a59\u5b50"
+      },
+      "caloriesPerServing": 86.0,
+      "proteinGrams": 1.7,
+      "carbohydrateGrams": 21.0,
+      "fatGrams": 0.2,
+      "imageAssetName": "img_catalog_food_fruit",
+      "placeholderLabel": {
+        "en": "Workout fruit",
+        "zh": "\u8bad\u7ec3\u6c34\u679c"
+      }
+    },
+    {
+      "id": "strawberries",
+      "name": {
+        "en": "Strawberries",
+        "zh": "\u8349\u8393"
+      },
+      "aliases": [
+        "strawberries"
+      ],
+      "category": "FRUIT",
+      "tags": [
+        "HIGH_FIBER",
+        "LOW_FAT",
+        "LOW_SUGAR"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "MORNING_SNACK",
+        "AFTERNOON_SNACK"
+      ],
+      "servingSizeGrams": 150.0,
+      "servingLabel": {
+        "en": "150 g serving",
+        "zh": "150 \u514b\u4e00\u4efd"
+      },
+      "caloriesPerServing": 48.0,
+      "proteinGrams": 1.0,
+      "carbohydrateGrams": 11.0,
+      "fatGrams": 0.5,
+      "imageAssetName": "img_catalog_food_fruit",
+      "placeholderLabel": {
+        "en": "Workout fruit",
+        "zh": "\u8bad\u7ec3\u6c34\u679c"
+      }
+    },
+    {
+      "id": "grapes",
+      "name": {
+        "en": "Grapes",
+        "zh": "\u8461\u8404"
+      },
+      "aliases": [
+        "grapes"
+      ],
+      "category": "FRUIT",
+      "tags": [
+        "PORTABLE",
+        "PRE_WORKOUT"
+      ],
+      "recommendedMealSlots": [
+        "MORNING_SNACK",
+        "AFTERNOON_SNACK",
+        "PRE_WORKOUT"
+      ],
+      "servingSizeGrams": 150.0,
+      "servingLabel": {
+        "en": "150 g serving",
+        "zh": "150 \u514b\u4e00\u4efd"
+      },
+      "caloriesPerServing": 104.0,
+      "proteinGrams": 1.1,
+      "carbohydrateGrams": 27.0,
+      "fatGrams": 0.2,
+      "imageAssetName": "img_catalog_food_fruit",
+      "placeholderLabel": {
+        "en": "Workout fruit",
+        "zh": "\u8bad\u7ec3\u6c34\u679c"
+      }
+    },
+    {
+      "id": "kiwi",
+      "name": {
+        "en": "Kiwi",
+        "zh": "\u5947\u5f02\u679c"
+      },
+      "aliases": [
+        "kiwi"
+      ],
+      "category": "FRUIT",
+      "tags": [
+        "HIGH_FIBER",
+        "LOW_FAT"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "MORNING_SNACK",
+        "AFTERNOON_SNACK"
+      ],
+      "servingSizeGrams": 150.0,
+      "servingLabel": {
+        "en": "2 kiwis",
+        "zh": "2 \u4e2a\u5947\u5f02\u679c"
+      },
+      "caloriesPerServing": 92.0,
+      "proteinGrams": 1.7,
+      "carbohydrateGrams": 22.0,
+      "fatGrams": 0.8,
+      "imageAssetName": "img_catalog_food_fruit",
+      "placeholderLabel": {
+        "en": "Workout fruit",
+        "zh": "\u8bad\u7ec3\u6c34\u679c"
+      }
+    },
+    {
+      "id": "pineapple",
+      "name": {
+        "en": "Pineapple",
+        "zh": "\u83e0\u841d"
+      },
+      "aliases": [
+        "pineapple"
+      ],
+      "category": "FRUIT",
+      "tags": [
+        "LOW_FAT",
+        "POST_WORKOUT"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "AFTERNOON_SNACK",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 160.0,
+      "servingLabel": {
+        "en": "160 g serving",
+        "zh": "160 \u514b\u4e00\u4efd"
+      },
+      "caloriesPerServing": 80.0,
+      "proteinGrams": 0.9,
+      "carbohydrateGrams": 21.0,
+      "fatGrams": 0.2,
+      "imageAssetName": "img_catalog_food_fruit",
+      "placeholderLabel": {
+        "en": "Workout fruit",
+        "zh": "\u8bad\u7ec3\u6c34\u679c"
+      }
+    },
+    {
+      "id": "mango",
+      "name": {
+        "en": "Mango",
+        "zh": "\u8292\u679c"
+      },
+      "aliases": [
+        "mango"
+      ],
+      "category": "FRUIT",
+      "tags": [
+        "PRE_WORKOUT",
+        "PORTABLE"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "AFTERNOON_SNACK",
+        "PRE_WORKOUT"
+      ],
+      "servingSizeGrams": 165.0,
+      "servingLabel": {
+        "en": "1 cup diced",
+        "zh": "1 \u676f\u8292\u679c\u4e01"
+      },
+      "caloriesPerServing": 99.0,
+      "proteinGrams": 1.4,
+      "carbohydrateGrams": 25.0,
+      "fatGrams": 0.6,
+      "imageAssetName": "img_catalog_food_fruit",
+      "placeholderLabel": {
+        "en": "Workout fruit",
+        "zh": "\u8bad\u7ec3\u6c34\u679c"
+      }
+    },
+    {
+      "id": "pear",
+      "name": {
+        "en": "Pear",
+        "zh": "\u68a8"
+      },
+      "aliases": [
+        "pear"
+      ],
+      "category": "FRUIT",
+      "tags": [
+        "HIGH_FIBER",
+        "PORTABLE"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "MORNING_SNACK",
+        "AFTERNOON_SNACK"
+      ],
+      "servingSizeGrams": 180.0,
+      "servingLabel": {
+        "en": "1 pear",
+        "zh": "1 \u4e2a\u68a8"
+      },
+      "caloriesPerServing": 101.0,
+      "proteinGrams": 0.6,
+      "carbohydrateGrams": 27.0,
+      "fatGrams": 0.2,
+      "imageAssetName": "img_catalog_food_fruit",
+      "placeholderLabel": {
+        "en": "Workout fruit",
+        "zh": "\u8bad\u7ec3\u6c34\u679c"
+      }
+    },
+    {
+      "id": "cottage_cheese",
+      "name": {
+        "en": "Cottage Cheese",
+        "zh": "\u8305\u5c4b\u5976\u916a"
+      },
+      "aliases": [
+        "cottage cheese"
+      ],
+      "category": "DAIRY",
+      "tags": [
+        "HIGH_PROTEIN",
+        "LOW_FAT",
+        "QUICK_PREP"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "AFTERNOON_SNACK",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 150.0,
+      "servingLabel": {
+        "en": "150 g cup",
+        "zh": "150 \u514b\u4e00\u676f"
+      },
+      "caloriesPerServing": 132.0,
+      "proteinGrams": 18.0,
+      "carbohydrateGrams": 5.0,
+      "fatGrams": 4.0,
+      "imageAssetName": "img_catalog_food_dairy",
+      "placeholderLabel": {
+        "en": "Protein dairy",
+        "zh": "\u9ad8\u86cb\u767d\u4e73\u5236\u54c1"
+      }
+    },
+    {
+      "id": "skyr",
+      "name": {
+        "en": "Skyr",
+        "zh": "\u51b0\u5c9b\u9178\u5976"
+      },
+      "aliases": [
+        "skyr"
+      ],
+      "category": "DAIRY",
+      "tags": [
+        "HIGH_PROTEIN",
+        "LOW_FAT",
+        "QUICK_PREP"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "MORNING_SNACK",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 150.0,
+      "servingLabel": {
+        "en": "150 g cup",
+        "zh": "150 \u514b\u4e00\u676f"
+      },
+      "caloriesPerServing": 96.0,
+      "proteinGrams": 17.0,
+      "carbohydrateGrams": 6.0,
+      "fatGrams": 0.3,
+      "imageAssetName": "img_catalog_food_dairy",
+      "placeholderLabel": {
+        "en": "Protein dairy",
+        "zh": "\u9ad8\u86cb\u767d\u4e73\u5236\u54c1"
+      }
+    },
+    {
+      "id": "kefir",
+      "name": {
+        "en": "Kefir",
+        "zh": "\u5f00\u83f2\u5c14\u9178\u5976\u996e"
+      },
+      "aliases": [
+        "kefir"
+      ],
+      "category": "DAIRY",
+      "tags": [
+        "HIGH_PROTEIN",
+        "QUICK_PREP",
+        "POST_WORKOUT"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "AFTERNOON_SNACK",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 250.0,
+      "servingLabel": {
+        "en": "250 ml bottle",
+        "zh": "250 \u6beb\u5347\u4e00\u74f6"
+      },
+      "caloriesPerServing": 150.0,
+      "proteinGrams": 10.0,
+      "carbohydrateGrams": 12.0,
+      "fatGrams": 5.0,
+      "imageAssetName": "img_catalog_food_dairy",
+      "placeholderLabel": {
+        "en": "Protein dairy",
+        "zh": "\u9ad8\u86cb\u767d\u4e73\u5236\u54c1"
+      }
+    },
+    {
+      "id": "low_fat_cheese_stick",
+      "name": {
+        "en": "Low-Fat Cheese Stick",
+        "zh": "\u4f4e\u8102\u829d\u58eb\u6761"
+      },
+      "aliases": [
+        "low-fat cheese stick"
+      ],
+      "category": "DAIRY",
+      "tags": [
+        "HIGH_PROTEIN",
+        "PORTABLE",
+        "LOW_SUGAR"
+      ],
+      "recommendedMealSlots": [
+        "MORNING_SNACK",
+        "AFTERNOON_SNACK"
+      ],
+      "servingSizeGrams": 28.0,
+      "servingLabel": {
+        "en": "1 stick",
+        "zh": "1 \u6839\u829d\u58eb\u6761"
+      },
+      "caloriesPerServing": 60.0,
+      "proteinGrams": 7.0,
+      "carbohydrateGrams": 1.0,
+      "fatGrams": 2.5,
+      "imageAssetName": "img_catalog_food_dairy",
+      "placeholderLabel": {
+        "en": "Protein dairy",
+        "zh": "\u9ad8\u86cb\u767d\u4e73\u5236\u54c1"
+      }
+    },
+    {
+      "id": "chocolate_milk",
+      "name": {
+        "en": "Chocolate Milk",
+        "zh": "\u5de7\u514b\u529b\u725b\u5976"
+      },
+      "aliases": [
+        "chocolate milk"
+      ],
+      "category": "DAIRY",
+      "tags": [
+        "QUICK_PREP",
+        "POST_WORKOUT"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 250.0,
+      "servingLabel": {
+        "en": "250 ml glass",
+        "zh": "250 \u6beb\u5347\u4e00\u676f"
+      },
+      "caloriesPerServing": 190.0,
+      "proteinGrams": 10.0,
+      "carbohydrateGrams": 30.0,
+      "fatGrams": 5.0,
+      "imageAssetName": "img_catalog_food_dairy",
+      "placeholderLabel": {
+        "en": "Protein dairy",
+        "zh": "\u9ad8\u86cb\u767d\u4e73\u5236\u54c1"
+      }
+    },
+    {
+      "id": "high_protein_pudding",
+      "name": {
+        "en": "High-Protein Pudding",
+        "zh": "\u9ad8\u86cb\u767d\u5e03\u4e01"
+      },
+      "aliases": [
+        "high-protein pudding"
+      ],
+      "category": "DAIRY",
+      "tags": [
+        "HIGH_PROTEIN",
+        "PORTABLE",
+        "LOW_SUGAR"
+      ],
+      "recommendedMealSlots": [
+        "AFTERNOON_SNACK",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 200.0,
+      "servingLabel": {
+        "en": "200 g cup",
+        "zh": "200 \u514b\u4e00\u676f"
+      },
+      "caloriesPerServing": 150.0,
+      "proteinGrams": 20.0,
+      "carbohydrateGrams": 14.0,
+      "fatGrams": 3.0,
+      "imageAssetName": "img_catalog_food_dairy",
+      "placeholderLabel": {
+        "en": "Protein dairy",
+        "zh": "\u9ad8\u86cb\u767d\u4e73\u5236\u54c1"
+      }
+    },
+    {
+      "id": "mozzarella_light",
+      "name": {
+        "en": "Light Mozzarella",
+        "zh": "\u4f4e\u8102\u9a6c\u82cf\u91cc\u62c9"
+      },
+      "aliases": [
+        "light mozzarella"
+      ],
+      "category": "DAIRY",
+      "tags": [
+        "HIGH_PROTEIN",
+        "LOW_FAT"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "AFTERNOON_SNACK",
+        "DINNER"
+      ],
+      "servingSizeGrams": 60.0,
+      "servingLabel": {
+        "en": "60 g serving",
+        "zh": "60 \u514b\u4e00\u4efd"
+      },
+      "caloriesPerServing": 110.0,
+      "proteinGrams": 13.0,
+      "carbohydrateGrams": 2.0,
+      "fatGrams": 6.0,
+      "imageAssetName": "img_catalog_food_dairy",
+      "placeholderLabel": {
+        "en": "Protein dairy",
+        "zh": "\u9ad8\u86cb\u767d\u4e73\u5236\u54c1"
+      }
+    },
+    {
+      "id": "lactose_free_milk",
+      "name": {
+        "en": "Lactose-Free Milk",
+        "zh": "\u65e0\u4e73\u7cd6\u725b\u5976"
+      },
+      "aliases": [
+        "lactose-free milk"
+      ],
+      "category": "DAIRY",
+      "tags": [
+        "HIGH_PROTEIN",
+        "LACTOSE_FREE",
+        "QUICK_PREP"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 250.0,
+      "servingLabel": {
+        "en": "250 ml glass",
+        "zh": "250 \u6beb\u5347\u4e00\u676f"
+      },
+      "caloriesPerServing": 120.0,
+      "proteinGrams": 9.0,
+      "carbohydrateGrams": 12.0,
+      "fatGrams": 4.0,
+      "imageAssetName": "img_catalog_food_dairy",
+      "placeholderLabel": {
+        "en": "Protein dairy",
+        "zh": "\u9ad8\u86cb\u767d\u4e73\u5236\u54c1"
+      }
+    },
+    {
+      "id": "peanut_butter",
+      "name": {
+        "en": "Peanut Butter",
+        "zh": "\u82b1\u751f\u9171"
+      },
+      "aliases": [
+        "peanut butter"
+      ],
+      "category": "FAT_SOURCE",
+      "tags": [
+        "PORTABLE",
+        "PRE_WORKOUT",
+        "QUICK_PREP"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "AFTERNOON_SNACK",
+        "PRE_WORKOUT"
+      ],
+      "servingSizeGrams": 32.0,
+      "servingLabel": {
+        "en": "2 tbsp",
+        "zh": "2 \u6c64\u5319"
+      },
+      "caloriesPerServing": 190.0,
+      "proteinGrams": 8.0,
+      "carbohydrateGrams": 7.0,
+      "fatGrams": 16.0,
+      "imageAssetName": "img_catalog_food_fat",
+      "placeholderLabel": {
+        "en": "Healthy fat",
+        "zh": "\u5065\u5eb7\u8102\u80aa"
+      }
+    },
+    {
+      "id": "walnuts",
+      "name": {
+        "en": "Walnuts",
+        "zh": "\u6838\u6843"
+      },
+      "aliases": [
+        "walnuts"
+      ],
+      "category": "FAT_SOURCE",
+      "tags": [
+        "HIGH_FIBER",
+        "PORTABLE"
+      ],
+      "recommendedMealSlots": [
+        "MORNING_SNACK",
+        "AFTERNOON_SNACK"
+      ],
+      "servingSizeGrams": 28.0,
+      "servingLabel": {
+        "en": "28 g serving",
+        "zh": "28 \u514b\u4e00\u4efd"
+      },
+      "caloriesPerServing": 185.0,
+      "proteinGrams": 4.3,
+      "carbohydrateGrams": 3.9,
+      "fatGrams": 18.5,
+      "imageAssetName": "img_catalog_food_fat",
+      "placeholderLabel": {
+        "en": "Healthy fat",
+        "zh": "\u5065\u5eb7\u8102\u80aa"
+      }
+    },
+    {
+      "id": "chia_seeds",
+      "name": {
+        "en": "Chia Seeds",
+        "zh": "\u5947\u4e9a\u7c7d"
+      },
+      "aliases": [
+        "chia seeds"
+      ],
+      "category": "FAT_SOURCE",
+      "tags": [
+        "HIGH_FIBER",
+        "VEGETARIAN",
+        "QUICK_PREP"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "AFTERNOON_SNACK"
+      ],
+      "servingSizeGrams": 20.0,
+      "servingLabel": {
+        "en": "20 g serving",
+        "zh": "20 \u514b\u4e00\u4efd"
+      },
+      "caloriesPerServing": 98.0,
+      "proteinGrams": 3.4,
+      "carbohydrateGrams": 8.4,
+      "fatGrams": 6.2,
+      "imageAssetName": "img_catalog_food_fat",
+      "placeholderLabel": {
+        "en": "Healthy fat",
+        "zh": "\u5065\u5eb7\u8102\u80aa"
+      }
+    },
+    {
+      "id": "olive_oil",
+      "name": {
+        "en": "Olive Oil",
+        "zh": "\u6a44\u6984\u6cb9"
+      },
+      "aliases": [
+        "olive oil"
+      ],
+      "category": "FAT_SOURCE",
+      "tags": [
+        "LOW_SUGAR",
+        "VEGETARIAN",
+        "QUICK_PREP"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER"
+      ],
+      "servingSizeGrams": 14.0,
+      "servingLabel": {
+        "en": "1 tbsp",
+        "zh": "1 \u6c64\u5319"
+      },
+      "caloriesPerServing": 119.0,
+      "proteinGrams": 0.0,
+      "carbohydrateGrams": 0.0,
+      "fatGrams": 13.5,
+      "imageAssetName": "img_catalog_food_fat",
+      "placeholderLabel": {
+        "en": "Healthy fat",
+        "zh": "\u5065\u5eb7\u8102\u80aa"
+      }
+    },
+    {
+      "id": "black_coffee",
+      "name": {
+        "en": "Black Coffee",
+        "zh": "\u9ed1\u5496\u5561"
+      },
+      "aliases": [
+        "black coffee"
+      ],
+      "category": "BEVERAGE",
+      "tags": [
+        "LOW_FAT",
+        "LOW_SUGAR",
+        "PORTABLE",
+        "PRE_WORKOUT"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "PRE_WORKOUT"
+      ],
+      "servingSizeGrams": 350.0,
+      "servingLabel": {
+        "en": "350 ml cup",
+        "zh": "350 \u6beb\u5347\u4e00\u676f"
+      },
+      "caloriesPerServing": 5.0,
+      "proteinGrams": 0.0,
+      "carbohydrateGrams": 1.0,
+      "fatGrams": 0.0,
+      "imageAssetName": "img_catalog_food_beverage",
+      "placeholderLabel": {
+        "en": "Recovery drink",
+        "zh": "\u6062\u590d\u996e\u54c1"
+      }
+    },
+    {
+      "id": "latte_low_fat",
+      "name": {
+        "en": "Low-Fat Latte",
+        "zh": "\u4f4e\u8102\u62ff\u94c1"
+      },
+      "aliases": [
+        "low-fat latte"
+      ],
+      "category": "BEVERAGE",
+      "tags": [
+        "QUICK_PREP",
+        "PRE_WORKOUT"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "MORNING_SNACK",
+        "PRE_WORKOUT"
+      ],
+      "servingSizeGrams": 350.0,
+      "servingLabel": {
+        "en": "350 ml cup",
+        "zh": "350 \u6beb\u5347\u4e00\u676f"
+      },
+      "caloriesPerServing": 120.0,
+      "proteinGrams": 9.0,
+      "carbohydrateGrams": 12.0,
+      "fatGrams": 3.0,
+      "imageAssetName": "img_catalog_food_beverage",
+      "placeholderLabel": {
+        "en": "Recovery drink",
+        "zh": "\u6062\u590d\u996e\u54c1"
+      }
+    },
+    {
+      "id": "whey_isolate_shake",
+      "name": {
+        "en": "Whey Isolate Shake",
+        "zh": "\u4e73\u6e05\u5206\u79bb\u86cb\u767d\u996e"
+      },
+      "aliases": [
+        "whey isolate shake"
+      ],
+      "category": "BEVERAGE",
+      "tags": [
+        "HIGH_PROTEIN",
+        "LOW_FAT",
+        "POST_WORKOUT",
+        "QUICK_PREP"
+      ],
+      "recommendedMealSlots": [
+        "POST_WORKOUT",
+        "AFTERNOON_SNACK"
+      ],
+      "servingSizeGrams": 330.0,
+      "servingLabel": {
+        "en": "1 bottle",
+        "zh": "1 \u74f6"
+      },
+      "caloriesPerServing": 150.0,
+      "proteinGrams": 30.0,
+      "carbohydrateGrams": 5.0,
+      "fatGrams": 1.0,
+      "imageAssetName": "img_catalog_food_beverage",
+      "placeholderLabel": {
+        "en": "Recovery drink",
+        "zh": "\u6062\u590d\u996e\u54c1"
+      }
+    },
+    {
+      "id": "soy_milk_drink",
+      "name": {
+        "en": "Soy Milk Drink",
+        "zh": "\u8c46\u5976"
+      },
+      "aliases": [
+        "soy milk drink"
+      ],
+      "category": "BEVERAGE",
+      "tags": [
+        "HIGH_PROTEIN",
+        "LACTOSE_FREE",
+        "QUICK_PREP"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "MORNING_SNACK",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 300.0,
+      "servingLabel": {
+        "en": "300 ml bottle",
+        "zh": "300 \u6beb\u5347\u4e00\u74f6"
+      },
+      "caloriesPerServing": 120.0,
+      "proteinGrams": 9.0,
+      "carbohydrateGrams": 10.0,
+      "fatGrams": 4.0,
+      "imageAssetName": "img_catalog_food_beverage",
+      "placeholderLabel": {
+        "en": "Recovery drink",
+        "zh": "\u6062\u590d\u996e\u54c1"
+      }
+    },
+    {
+      "id": "electrolyte_drink",
+      "name": {
+        "en": "Electrolyte Drink",
+        "zh": "\u7535\u89e3\u8d28\u996e\u6599"
+      },
+      "aliases": [
+        "electrolyte drink"
+      ],
+      "category": "BEVERAGE",
+      "tags": [
+        "LOW_FAT",
+        "LOW_SUGAR",
+        "PORTABLE",
+        "POST_WORKOUT"
+      ],
+      "recommendedMealSlots": [
+        "POST_WORKOUT",
+        "AFTERNOON_SNACK"
+      ],
+      "servingSizeGrams": 500.0,
+      "servingLabel": {
+        "en": "500 ml bottle",
+        "zh": "500 \u6beb\u5347\u4e00\u74f6"
+      },
+      "caloriesPerServing": 20.0,
+      "proteinGrams": 0.0,
+      "carbohydrateGrams": 5.0,
+      "fatGrams": 0.0,
+      "imageAssetName": "img_catalog_food_beverage",
+      "placeholderLabel": {
+        "en": "Recovery drink",
+        "zh": "\u6062\u590d\u996e\u54c1"
+      }
+    },
+    {
+      "id": "coconut_water",
+      "name": {
+        "en": "Coconut Water",
+        "zh": "\u6930\u5b50\u6c34"
+      },
+      "aliases": [
+        "coconut water"
+      ],
+      "category": "BEVERAGE",
+      "tags": [
+        "LOW_FAT",
+        "POST_WORKOUT",
+        "PORTABLE"
+      ],
+      "recommendedMealSlots": [
+        "POST_WORKOUT",
+        "AFTERNOON_SNACK"
+      ],
+      "servingSizeGrams": 330.0,
+      "servingLabel": {
+        "en": "330 ml bottle",
+        "zh": "330 \u6beb\u5347\u4e00\u74f6"
+      },
+      "caloriesPerServing": 60.0,
+      "proteinGrams": 0.0,
+      "carbohydrateGrams": 15.0,
+      "fatGrams": 0.0,
+      "imageAssetName": "img_catalog_food_beverage",
+      "placeholderLabel": {
+        "en": "Recovery drink",
+        "zh": "\u6062\u590d\u996e\u54c1"
+      }
+    },
+    {
+      "id": "green_tea_bottle",
+      "name": {
+        "en": "Green Tea Bottle",
+        "zh": "\u74f6\u88c5\u7eff\u8336"
+      },
+      "aliases": [
+        "green tea bottle"
+      ],
+      "category": "BEVERAGE",
+      "tags": [
+        "LOW_FAT",
+        "LOW_SUGAR",
+        "PORTABLE"
+      ],
+      "recommendedMealSlots": [
+        "MORNING_SNACK",
+        "AFTERNOON_SNACK"
+      ],
+      "servingSizeGrams": 500.0,
+      "servingLabel": {
+        "en": "500 ml bottle",
+        "zh": "500 \u6beb\u5347\u4e00\u74f6"
+      },
+      "caloriesPerServing": 5.0,
+      "proteinGrams": 0.0,
+      "carbohydrateGrams": 1.0,
+      "fatGrams": 0.0,
+      "imageAssetName": "img_catalog_food_beverage",
+      "placeholderLabel": {
+        "en": "Recovery drink",
+        "zh": "\u6062\u590d\u996e\u54c1"
+      }
+    },
+    {
+      "id": "high_protein_milk_drink",
+      "name": {
+        "en": "High-Protein Milk Drink",
+        "zh": "\u9ad8\u86cb\u767d\u725b\u5976\u996e"
+      },
+      "aliases": [
+        "high-protein milk drink"
+      ],
+      "category": "BEVERAGE",
+      "tags": [
+        "HIGH_PROTEIN",
+        "PORTABLE",
+        "POST_WORKOUT"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 330.0,
+      "servingLabel": {
+        "en": "1 bottle",
+        "zh": "1 \u74f6"
+      },
+      "caloriesPerServing": 160.0,
+      "proteinGrams": 20.0,
+      "carbohydrateGrams": 13.0,
+      "fatGrams": 3.0,
+      "imageAssetName": "img_catalog_food_beverage",
+      "placeholderLabel": {
+        "en": "Recovery drink",
+        "zh": "\u6062\u590d\u996e\u54c1"
+      }
+    },
+    {
+      "id": "beef_jerky",
+      "name": {
+        "en": "Beef Jerky",
+        "zh": "\u725b\u8089\u5e72"
+      },
+      "aliases": [
+        "beef jerky"
+      ],
+      "category": "SNACK",
+      "tags": [
+        "HIGH_PROTEIN",
+        "PORTABLE",
+        "LOW_FAT"
+      ],
+      "recommendedMealSlots": [
+        "MORNING_SNACK",
+        "AFTERNOON_SNACK",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 40.0,
+      "servingLabel": {
+        "en": "40 g pack",
+        "zh": "40 \u514b\u4e00\u5305"
+      },
+      "caloriesPerServing": 116.0,
+      "proteinGrams": 18.0,
+      "carbohydrateGrams": 8.0,
+      "fatGrams": 1.5,
+      "imageAssetName": "img_catalog_food_snack",
+      "placeholderLabel": {
+        "en": "Snack",
+        "zh": "\u96f6\u98df\u52a0\u9910"
+      }
+    },
+    {
+      "id": "roasted_chickpeas",
+      "name": {
+        "en": "Roasted Chickpeas",
+        "zh": "\u70d8\u70e4\u9e70\u5634\u8c46"
+      },
+      "aliases": [
+        "roasted chickpeas"
+      ],
+      "category": "SNACK",
+      "tags": [
+        "HIGH_FIBER",
+        "VEGETARIAN",
+        "PORTABLE"
+      ],
+      "recommendedMealSlots": [
+        "AFTERNOON_SNACK",
+        "MORNING_SNACK"
+      ],
+      "servingSizeGrams": 40.0,
+      "servingLabel": {
+        "en": "40 g pack",
+        "zh": "40 \u514b\u4e00\u5305"
+      },
+      "caloriesPerServing": 160.0,
+      "proteinGrams": 7.0,
+      "carbohydrateGrams": 23.0,
+      "fatGrams": 4.0,
+      "imageAssetName": "img_catalog_food_snack",
+      "placeholderLabel": {
+        "en": "Snack",
+        "zh": "\u96f6\u98df\u52a0\u9910"
+      }
+    },
+    {
+      "id": "protein_cookie",
+      "name": {
+        "en": "Protein Cookie",
+        "zh": "\u9ad8\u86cb\u767d\u66f2\u5947"
+      },
+      "aliases": [
+        "protein cookie"
+      ],
+      "category": "SNACK",
+      "tags": [
+        "HIGH_PROTEIN",
+        "PORTABLE",
+        "PRE_WORKOUT"
+      ],
+      "recommendedMealSlots": [
+        "AFTERNOON_SNACK",
+        "PRE_WORKOUT",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 60.0,
+      "servingLabel": {
+        "en": "1 cookie",
+        "zh": "1 \u5757\u66f2\u5947"
+      },
+      "caloriesPerServing": 220.0,
+      "proteinGrams": 16.0,
+      "carbohydrateGrams": 20.0,
+      "fatGrams": 9.0,
+      "imageAssetName": "img_catalog_food_snack",
+      "placeholderLabel": {
+        "en": "Snack",
+        "zh": "\u96f6\u98df\u52a0\u9910"
+      }
+    },
+    {
+      "id": "popcorn_bag",
+      "name": {
+        "en": "Popcorn Bag",
+        "zh": "\u7206\u7c73\u82b1\u5c0f\u5305"
+      },
+      "aliases": [
+        "popcorn bag"
+      ],
+      "category": "SNACK",
+      "tags": [
+        "HIGH_FIBER",
+        "LOW_FAT",
+        "PORTABLE"
+      ],
+      "recommendedMealSlots": [
+        "AFTERNOON_SNACK"
+      ],
+      "servingSizeGrams": 28.0,
+      "servingLabel": {
+        "en": "1 mini bag",
+        "zh": "1 \u5c0f\u5305"
+      },
+      "caloriesPerServing": 120.0,
+      "proteinGrams": 3.0,
+      "carbohydrateGrams": 19.0,
+      "fatGrams": 3.5,
+      "imageAssetName": "img_catalog_food_snack",
+      "placeholderLabel": {
+        "en": "Snack",
+        "zh": "\u96f6\u98df\u52a0\u9910"
+      }
+    },
+    {
+      "id": "fruit_nut_bar",
+      "name": {
+        "en": "Fruit Nut Bar",
+        "zh": "\u679c\u4ec1\u80fd\u91cf\u68d2"
+      },
+      "aliases": [
+        "fruit nut bar"
+      ],
+      "category": "SNACK",
+      "tags": [
+        "PORTABLE",
+        "PRE_WORKOUT",
+        "QUICK_PREP"
+      ],
+      "recommendedMealSlots": [
+        "MORNING_SNACK",
+        "AFTERNOON_SNACK",
+        "PRE_WORKOUT"
+      ],
+      "servingSizeGrams": 45.0,
+      "servingLabel": {
+        "en": "1 bar",
+        "zh": "1 \u6839\u80fd\u91cf\u68d2"
+      },
+      "caloriesPerServing": 190.0,
+      "proteinGrams": 5.0,
+      "carbohydrateGrams": 24.0,
+      "fatGrams": 8.0,
+      "imageAssetName": "img_catalog_food_snack",
+      "placeholderLabel": {
+        "en": "Snack",
+        "zh": "\u96f6\u98df\u52a0\u9910"
+      }
+    },
+    {
+      "id": "protein_chips",
+      "name": {
+        "en": "Protein Chips",
+        "zh": "\u9ad8\u86cb\u767d\u85af\u7247"
+      },
+      "aliases": [
+        "protein chips"
+      ],
+      "category": "SNACK",
+      "tags": [
+        "HIGH_PROTEIN",
+        "PORTABLE"
+      ],
+      "recommendedMealSlots": [
+        "AFTERNOON_SNACK",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 45.0,
+      "servingLabel": {
+        "en": "1 bag",
+        "zh": "1 \u888b"
+      },
+      "caloriesPerServing": 140.0,
+      "proteinGrams": 18.0,
+      "carbohydrateGrams": 6.0,
+      "fatGrams": 4.0,
+      "imageAssetName": "img_catalog_food_snack",
+      "placeholderLabel": {
+        "en": "Snack",
+        "zh": "\u96f6\u98df\u52a0\u9910"
+      }
+    },
+    {
+      "id": "banana_oat_muffin",
+      "name": {
+        "en": "Banana Oat Muffin",
+        "zh": "\u9999\u8549\u71d5\u9ea6\u739b\u82ac"
+      },
+      "aliases": [
+        "banana oat muffin"
+      ],
+      "category": "SNACK",
+      "tags": [
+        "PORTABLE",
+        "PRE_WORKOUT",
+        "QUICK_PREP"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "MORNING_SNACK",
+        "PRE_WORKOUT"
+      ],
+      "servingSizeGrams": 70.0,
+      "servingLabel": {
+        "en": "1 muffin",
+        "zh": "1 \u4e2a\u739b\u82ac"
+      },
+      "caloriesPerServing": 180.0,
+      "proteinGrams": 6.0,
+      "carbohydrateGrams": 28.0,
+      "fatGrams": 5.0,
+      "imageAssetName": "img_catalog_food_snack",
+      "placeholderLabel": {
+        "en": "Snack",
+        "zh": "\u96f6\u98df\u52a0\u9910"
+      }
+    },
+    {
+      "id": "chicken_wrap_box",
+      "name": {
+        "en": "Chicken Wrap Box",
+        "zh": "\u9e21\u8089\u5377\u5957\u9910"
+      },
+      "aliases": [
+        "chicken wrap box"
+      ],
+      "category": "READY_MEAL",
+      "tags": [
+        "HIGH_PROTEIN",
+        "PORTABLE",
+        "EAT_OUT_FRIENDLY"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 320.0,
+      "servingLabel": {
+        "en": "1 box",
+        "zh": "1 \u76d2\u5957\u9910"
+      },
+      "caloriesPerServing": 430.0,
+      "proteinGrams": 32.0,
+      "carbohydrateGrams": 42.0,
+      "fatGrams": 14.0,
+      "imageAssetName": "img_catalog_food_meal",
+      "placeholderLabel": {
+        "en": "Ready meal",
+        "zh": "\u5373\u98df\u5065\u8eab\u9910"
+      }
+    },
+    {
+      "id": "turkey_sandwich_box",
+      "name": {
+        "en": "Turkey Sandwich Box",
+        "zh": "\u706b\u9e21\u4e09\u660e\u6cbb\u5957\u9910"
+      },
+      "aliases": [
+        "turkey sandwich box"
+      ],
+      "category": "READY_MEAL",
+      "tags": [
+        "HIGH_PROTEIN",
+        "PORTABLE",
+        "EAT_OUT_FRIENDLY"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "AFTERNOON_SNACK"
+      ],
+      "servingSizeGrams": 300.0,
+      "servingLabel": {
+        "en": "1 box",
+        "zh": "1 \u76d2\u5957\u9910"
+      },
+      "caloriesPerServing": 410.0,
+      "proteinGrams": 28.0,
+      "carbohydrateGrams": 41.0,
+      "fatGrams": 13.0,
+      "imageAssetName": "img_catalog_food_meal",
+      "placeholderLabel": {
+        "en": "Ready meal",
+        "zh": "\u5373\u98df\u5065\u8eab\u9910"
+      }
+    },
+    {
+      "id": "beef_rice_bowl",
+      "name": {
+        "en": "Beef Rice Bowl",
+        "zh": "\u725b\u8089\u996d\u7897"
+      },
+      "aliases": [
+        "beef rice bowl"
+      ],
+      "category": "READY_MEAL",
+      "tags": [
+        "HIGH_PROTEIN",
+        "QUICK_PREP",
+        "EAT_OUT_FRIENDLY"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "DINNER",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 350.0,
+      "servingLabel": {
+        "en": "1 bowl",
+        "zh": "1 \u7897"
+      },
+      "caloriesPerServing": 520.0,
+      "proteinGrams": 32.0,
+      "carbohydrateGrams": 56.0,
+      "fatGrams": 18.0,
+      "imageAssetName": "img_catalog_food_meal",
+      "placeholderLabel": {
+        "en": "Ready meal",
+        "zh": "\u5373\u98df\u5065\u8eab\u9910"
+      }
+    },
+    {
+      "id": "tuna_pasta_salad",
+      "name": {
+        "en": "Tuna Pasta Salad",
+        "zh": "\u91d1\u67aa\u9c7c\u610f\u9762\u6c99\u62c9"
+      },
+      "aliases": [
+        "tuna pasta salad"
+      ],
+      "category": "READY_MEAL",
+      "tags": [
+        "HIGH_PROTEIN",
+        "PORTABLE",
+        "QUICK_PREP"
+      ],
+      "recommendedMealSlots": [
+        "LUNCH",
+        "AFTERNOON_SNACK"
+      ],
+      "servingSizeGrams": 280.0,
+      "servingLabel": {
+        "en": "1 bowl",
+        "zh": "1 \u7897"
+      },
+      "caloriesPerServing": 390.0,
+      "proteinGrams": 24.0,
+      "carbohydrateGrams": 42.0,
+      "fatGrams": 12.0,
+      "imageAssetName": "img_catalog_food_meal",
+      "placeholderLabel": {
+        "en": "Ready meal",
+        "zh": "\u5373\u98df\u5065\u8eab\u9910"
+      }
+    },
+    {
+      "id": "overnight_oats_cup",
+      "name": {
+        "en": "Overnight Oats Cup",
+        "zh": "\u9694\u591c\u71d5\u9ea6\u676f"
+      },
+      "aliases": [
+        "overnight oats cup"
+      ],
+      "category": "READY_MEAL",
+      "tags": [
+        "HIGH_FIBER",
+        "QUICK_PREP",
+        "PRE_WORKOUT"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "PRE_WORKOUT"
+      ],
+      "servingSizeGrams": 250.0,
+      "servingLabel": {
+        "en": "1 cup",
+        "zh": "1 \u676f"
+      },
+      "caloriesPerServing": 320.0,
+      "proteinGrams": 16.0,
+      "carbohydrateGrams": 45.0,
+      "fatGrams": 8.0,
+      "imageAssetName": "img_catalog_food_meal",
+      "placeholderLabel": {
+        "en": "Ready meal",
+        "zh": "\u5373\u98df\u5065\u8eab\u9910"
+      }
+    },
+    {
+      "id": "yogurt_fruit_cup",
+      "name": {
+        "en": "Yogurt Fruit Cup",
+        "zh": "\u9178\u5976\u6c34\u679c\u676f"
+      },
+      "aliases": [
+        "yogurt fruit cup"
+      ],
+      "category": "READY_MEAL",
+      "tags": [
+        "HIGH_PROTEIN",
+        "QUICK_PREP",
+        "PORTABLE"
+      ],
+      "recommendedMealSlots": [
+        "BREAKFAST",
+        "MORNING_SNACK",
+        "POST_WORKOUT"
+      ],
+      "servingSizeGrams": 220.0,
+      "servingLabel": {
+        "en": "1 cup",
+        "zh": "1 \u676f"
+      },
+      "caloriesPerServing": 260.0,
+      "proteinGrams": 18.0,
+      "carbohydrateGrams": 32.0,
+      "fatGrams": 6.0,
+      "imageAssetName": "img_catalog_food_meal",
+      "placeholderLabel": {
+        "en": "Ready meal",
+        "zh": "\u5373\u98df\u5065\u8eab\u9910"
+      }
+    }
+  ]
+}

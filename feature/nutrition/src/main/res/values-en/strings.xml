@@ -1,0 +1,99 @@
+<resources>
+    <string name="nutrition_title">Nutrition Guidance</string>
+    <string name="nutrition_action_back">Back</string>
+    <string name="nutrition_action_cancel">Cancel</string>
+    <string name="nutrition_action_save">Save</string>
+    <string name="nutrition_loading">Building your nutrition guidance...</string>
+    <string name="nutrition_empty_title">No nutrition profile yet</string>
+    <string name="nutrition_empty_message">After onboarding and saving your basics, this page will generate local nutrition suggestions.</string>
+    <string name="nutrition_error_title">Couldn\'t load nutrition guidance</string>
+    <string name="nutrition_error_message">Try again in a moment, or reopen the nutrition page.</string>
+
+    <string name="nutrition_notice_title">Guidance Scope</string>
+    <string name="nutrition_notice_body">Everything below is generated from local rules and estimates and is offered only as guidance, estimates, and reference. It does not replace medical or professional nutrition advice.</string>
+    <string name="nutrition_calorie_title">Daily Calorie Target</string>
+    <string name="nutrition_calorie_value">%1$d kcal / day</string>
+    <string name="nutrition_calorie_subtitle">Maintenance is about %1$d kcal, activity factor %2$s, goal adjustment %3$+d kcal, with a protective floor of %4$d kcal.</string>
+    <string name="nutrition_macro_title">Macro Guidance</string>
+    <string name="nutrition_macro_summary">Protein %1$dg / Carbs %2$dg / Fat %3$dg</string>
+    <string name="nutrition_macro_detail">Protein is estimated at %1$s g/kg, fat at %2$s g/kg, and carbs use the remaining calories.</string>
+    <string name="nutrition_meal_title">1-Day Meal Template</string>
+    <string name="nutrition_meal_item_title">%1$s: %2$s</string>
+    <string name="nutrition_swap_title">Food Swap Suggestions</string>
+    <string name="nutrition_tip_title">Pre/Post Workout Tips</string>
+    <string name="nutrition_tip_item_title">%1$s: %2$s</string>
+    <string name="nutrition_edit_preferences">Edit Nutrition Preferences</string>
+
+    <string name="nutrition_editor_title">Edit Nutrition Preferences</string>
+    <string name="nutrition_editor_diet_tags">Diet Tags</string>
+    <string name="nutrition_editor_diet_notes">Diet Notes</string>
+    <string name="nutrition_editor_meals_per_day">Meals Per Day</string>
+    <string name="nutrition_editor_dining_mode">Dining Mode</string>
+    <string name="nutrition_editor_cooking_effort">Cooking Effort</string>
+    <string name="nutrition_editor_avoidance_notes">Extra Avoidance Notes</string>
+    <string name="nutrition_meals_per_day_value">%1$d meals</string>
+
+    <string name="nutrition_slot_breakfast">Breakfast</string>
+    <string name="nutrition_slot_morning_snack">Morning Snack</string>
+    <string name="nutrition_slot_lunch">Lunch</string>
+    <string name="nutrition_slot_afternoon_snack">Afternoon Snack</string>
+    <string name="nutrition_slot_dinner">Dinner</string>
+    <string name="nutrition_slot_pre_workout">Pre-workout</string>
+    <string name="nutrition_slot_post_workout">Post-workout</string>
+
+    <string name="nutrition_meal_breakfast_protein_oats_title">Protein Oat Bowl</string>
+    <string name="nutrition_meal_breakfast_protein_oats_body">Use oats, milk or soy milk, protein powder, and fruit for a quick breakfast that keeps energy steady on training days.</string>
+    <string name="nutrition_meal_breakfast_tofu_wrap_title">Tofu Wrap Breakfast</string>
+    <string name="nutrition_meal_breakfast_tofu_wrap_body">Wrap tofu, egg alternatives, and greens in a whole-wheat tortilla for a plant-forward breakfast with solid protein.</string>
+    <string name="nutrition_meal_breakfast_yogurt_cup_title">Yogurt Fruit Cup</string>
+    <string name="nutrition_meal_breakfast_yogurt_cup_body">Plain yogurt with fruit and nuts is fast to prepare and works well for lower-effort mornings.</string>
+
+    <string name="nutrition_meal_lunch_balanced_bowl_title">Balanced Lunch Bowl</string>
+    <string name="nutrition_meal_lunch_balanced_bowl_body">A serving of carbs, a lean protein, and two servings of vegetables works well for most muscle gain or maintenance goals.</string>
+    <string name="nutrition_meal_lunch_vegetarian_bowl_title">Plant Protein Bowl</string>
+    <string name="nutrition_meal_lunch_vegetarian_bowl_body">Use tofu, grains, and beans to keep lunch protein and fiber on track with vegetarian preferences.</string>
+    <string name="nutrition_meal_lunch_takeout_combo_title">Takeout Lunch Combo</string>
+    <string name="nutrition_meal_lunch_takeout_combo_body">Prioritize two vegetables, a simple carb, and one clear protein source so eating out still keeps structure.</string>
+
+    <string name="nutrition_meal_snack_yogurt_fruit_title">Yogurt and Fruit</string>
+    <string name="nutrition_meal_snack_yogurt_fruit_body">A practical between-meal option that adds energy and protein without getting too heavy.</string>
+    <string name="nutrition_meal_snack_nuts_fruit_title">Nuts and Fruit</string>
+    <string name="nutrition_meal_snack_nuts_fruit_body">Easy to carry on the go and especially helpful if you avoid lactose or eat out often.</string>
+    <string name="nutrition_meal_snack_protein_shake_title">Protein Shake Snack</string>
+    <string name="nutrition_meal_snack_protein_shake_body">Quick to prepare and useful after training or when afternoon energy starts to dip.</string>
+    <string name="nutrition_meal_snack_egg_sandwich_title">Egg Sandwich</string>
+    <string name="nutrition_meal_snack_egg_sandwich_body">If you do not mind a bit more prep, this option is more filling and still easy to portion.</string>
+
+    <string name="nutrition_meal_dinner_lean_plate_title">Lean Dinner Plate</string>
+    <string name="nutrition_meal_dinner_lean_plate_body">Build dinner around chicken, fish, or tofu with vegetables and a moderate serving of carbs.</string>
+    <string name="nutrition_meal_dinner_home_stir_fry_title">Home Stir-fry Dinner</string>
+    <string name="nutrition_meal_dinner_home_stir_fry_body">Prep protein and vegetables ahead of time and you can finish a solid meal in just a few minutes.</string>
+    <string name="nutrition_meal_dinner_tofu_plate_title">Tofu Veg Dinner Plate</string>
+    <string name="nutrition_meal_dinner_tofu_plate_body">Center the meal on tofu, mushrooms, and dark leafy vegetables for a simple plant-based dinner.</string>
+
+    <string name="nutrition_swap_sugary_drink_title">Swap sugary drinks for zero-sugar options</string>
+    <string name="nutrition_swap_sugary_drink_body">Replacing milk tea, soda, or juice with unsweetened tea, sparkling water, or coffee is often the easiest calorie-saving move.</string>
+    <string name="nutrition_swap_refined_carb_title">Swap refined carbs for higher-fiber choices</string>
+    <string name="nutrition_swap_refined_carb_body">When you want bread or dessert, try whole grains, corn, or potatoes first to keep fullness steadier.</string>
+    <string name="nutrition_swap_fried_side_title">Swap fried sides for vegetables</string>
+    <string name="nutrition_swap_fried_side_body">Switch fries or other fried extras to vegetables or soup to cut down on hidden oils more easily.</string>
+    <string name="nutrition_swap_sauce_control_title">Ask for sauces on the side</string>
+    <string name="nutrition_swap_sauce_control_body">Having sauces served separately gives you much more control over calories when eating out.</string>
+    <string name="nutrition_swap_lean_protein_title">Swap fattier meats for leaner protein</string>
+    <string name="nutrition_swap_lean_protein_body">Replacing some fatty beef or pork with chicken, fish, or shrimp makes it easier to hit protein without overshooting fat.</string>
+    <string name="nutrition_swap_plant_protein_upgrade_title">Upgrade your plant protein combo</string>
+    <string name="nutrition_swap_plant_protein_upgrade_body">Pair tofu with beans and grains to bring plant-based meals closer to a more complete protein mix.</string>
+    <string name="nutrition_swap_dessert_protein_title">Swap dessert for fruit plus protein</string>
+    <string name="nutrition_swap_dessert_protein_body">If you want something sweet, fruit with yogurt or a protein shake is often easier to control while still feeling satisfying.</string>
+    <string name="nutrition_swap_breakfast_protein_title">Add protein to a low-protein breakfast</string>
+    <string name="nutrition_swap_breakfast_protein_body">If breakfast is often just bread or porridge, adding eggs, yogurt, or soy milk brings it closer to your recovery needs.</string>
+
+    <string name="nutrition_tip_pre_workout_light_carbs_title">Top up with light carbs before training</string>
+    <string name="nutrition_tip_pre_workout_light_carbs_body">About 60-90 minutes before training, a simple carb plus a little protein can help your session feel steadier.</string>
+    <string name="nutrition_tip_pre_workout_regular_meal_title">Leave space between a full meal and training</string>
+    <string name="nutrition_tip_pre_workout_regular_meal_body">If you only eat a few meals each day, try to finish the pre-workout main meal 2-3 hours before training.</string>
+    <string name="nutrition_tip_post_workout_recovery_plate_title">Refuel with protein and carbs after training</string>
+    <string name="nutrition_tip_post_workout_recovery_plate_body">Within 1-2 hours after training, prioritize one serving of protein and one serving of carbs to support recovery.</string>
+    <string name="nutrition_tip_post_workout_lean_recovery_title">Do not skip recovery during fat loss</string>
+    <string name="nutrition_tip_post_workout_lean_recovery_body">Even in a fat-loss phase, it helps to refill protein first and then add a measured amount of carbs after training.</string>
+</resources>

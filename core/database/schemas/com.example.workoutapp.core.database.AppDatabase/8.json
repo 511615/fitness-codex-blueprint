@@ -1,0 +1,1572 @@
+﻿{
+    "formatVersion":  1,
+    "database":  {
+                     "version":  8,
+                     "identityHash":  "5499dc4593a9ced64a1251ca78df4a81",
+                     "entities":  [
+                                      {
+                                          "tableName":  "user_profile",
+                                          "createSql":  "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER NOT NULL, `nickname` TEXT, `gender` TEXT, `age` INTEGER NOT NULL, `heightCm` INTEGER NOT NULL, `weightKg` INTEGER NOT NULL, `trainingGoal` TEXT NOT NULL, `trainingLevel` TEXT NOT NULL, `trainingDaysPerWeek` INTEGER NOT NULL, `sessionDurationMinutes` INTEGER NOT NULL, `trainingScene` TEXT NOT NULL, `availableEquipment` TEXT NOT NULL, `equipmentNotes` TEXT NOT NULL, `dietTags` TEXT NOT NULL, `dietNotes` TEXT NOT NULL, `onboardingCompletedAtEpochMillis` INTEGER NOT NULL, PRIMARY KEY(`id`))",
+                                          "fields":  [
+                                                         {
+                                                             "fieldPath":  "id",
+                                                             "columnName":  "id",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "nickname",
+                                                             "columnName":  "nickname",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "gender",
+                                                             "columnName":  "gender",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "age",
+                                                             "columnName":  "age",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "heightCm",
+                                                             "columnName":  "heightCm",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "weightKg",
+                                                             "columnName":  "weightKg",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "trainingGoal",
+                                                             "columnName":  "trainingGoal",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "trainingLevel",
+                                                             "columnName":  "trainingLevel",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "trainingDaysPerWeek",
+                                                             "columnName":  "trainingDaysPerWeek",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "sessionDurationMinutes",
+                                                             "columnName":  "sessionDurationMinutes",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "trainingScene",
+                                                             "columnName":  "trainingScene",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "availableEquipment",
+                                                             "columnName":  "availableEquipment",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "equipmentNotes",
+                                                             "columnName":  "equipmentNotes",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "dietTags",
+                                                             "columnName":  "dietTags",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "dietNotes",
+                                                             "columnName":  "dietNotes",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "onboardingCompletedAtEpochMillis",
+                                                             "columnName":  "onboardingCompletedAtEpochMillis",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         }
+                                                     ],
+                                          "primaryKey":  {
+                                                             "autoGenerate":  false,
+                                                             "columnNames":  [
+                                                                                 "id"
+                                                                             ]
+                                                         },
+                                          "indices":  [
+
+                                                      ],
+                                          "foreignKeys":  [
+
+                                                          ]
+                                      },
+                                      {
+                                          "tableName":  "exercises",
+                                          "createSql":  "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `name` TEXT NOT NULL, `aliases` TEXT NOT NULL, `shortDescription` TEXT NOT NULL, `primaryMuscleGroups` TEXT NOT NULL, `secondaryMuscleGroups` TEXT NOT NULL, `equipmentTypes` TEXT NOT NULL, `difficulty` TEXT NOT NULL, `pattern` TEXT NOT NULL, `trainingScenes` TEXT NOT NULL, `tags` TEXT NOT NULL, `imageAssetName` TEXT, `animationAssetName` TEXT, `videoUrl` TEXT, `mediaPlaceholderLabel` TEXT NOT NULL, `steps` TEXT NOT NULL, `breathing` TEXT NOT NULL, `commonMistakes` TEXT NOT NULL, `defaultSets` INTEGER NOT NULL, `defaultReps` TEXT NOT NULL, `defaultRestSeconds` INTEGER NOT NULL, PRIMARY KEY(`id`))",
+                                          "fields":  [
+                                                         {
+                                                             "fieldPath":  "id",
+                                                             "columnName":  "id",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "name",
+                                                             "columnName":  "name",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "aliases",
+                                                             "columnName":  "aliases",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "shortDescription",
+                                                             "columnName":  "shortDescription",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "primaryMuscleGroups",
+                                                             "columnName":  "primaryMuscleGroups",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "secondaryMuscleGroups",
+                                                             "columnName":  "secondaryMuscleGroups",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "equipmentTypes",
+                                                             "columnName":  "equipmentTypes",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "difficulty",
+                                                             "columnName":  "difficulty",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "pattern",
+                                                             "columnName":  "pattern",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "trainingScenes",
+                                                             "columnName":  "trainingScenes",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "tags",
+                                                             "columnName":  "tags",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "imageAssetName",
+                                                             "columnName":  "imageAssetName",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "animationAssetName",
+                                                             "columnName":  "animationAssetName",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "videoUrl",
+                                                             "columnName":  "videoUrl",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "mediaPlaceholderLabel",
+                                                             "columnName":  "mediaPlaceholderLabel",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "steps",
+                                                             "columnName":  "steps",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "breathing",
+                                                             "columnName":  "breathing",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "commonMistakes",
+                                                             "columnName":  "commonMistakes",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "defaultSets",
+                                                             "columnName":  "defaultSets",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "defaultReps",
+                                                             "columnName":  "defaultReps",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "defaultRestSeconds",
+                                                             "columnName":  "defaultRestSeconds",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         }
+                                                     ],
+                                          "primaryKey":  {
+                                                             "autoGenerate":  false,
+                                                             "columnNames":  [
+                                                                                 "id"
+                                                                             ]
+                                                         },
+                                          "indices":  [
+
+                                                      ],
+                                          "foreignKeys":  [
+
+                                                          ]
+                                      },
+                                      {
+                                          "tableName":  "exercise_alternatives",
+                                          "createSql":  "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`sourceExerciseId` TEXT NOT NULL, `targetExerciseId` TEXT NOT NULL, `reason` TEXT NOT NULL, PRIMARY KEY(`sourceExerciseId`, `targetExerciseId`))",
+                                          "fields":  [
+                                                         {
+                                                             "fieldPath":  "sourceExerciseId",
+                                                             "columnName":  "sourceExerciseId",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "targetExerciseId",
+                                                             "columnName":  "targetExerciseId",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "reason",
+                                                             "columnName":  "reason",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         }
+                                                     ],
+                                          "primaryKey":  {
+                                                             "autoGenerate":  false,
+                                                             "columnNames":  [
+                                                                                 "sourceExerciseId",
+                                                                                 "targetExerciseId"
+                                                                             ]
+                                                         },
+                                          "indices":  [
+
+                                                      ],
+                                          "foreignKeys":  [
+
+                                                          ]
+                                      },
+                                      {
+                                          "tableName":  "exercise_favorites",
+                                          "createSql":  "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`exerciseId` TEXT NOT NULL, `createdAtEpochMillis` INTEGER NOT NULL, PRIMARY KEY(`exerciseId`))",
+                                          "fields":  [
+                                                         {
+                                                             "fieldPath":  "exerciseId",
+                                                             "columnName":  "exerciseId",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "createdAtEpochMillis",
+                                                             "columnName":  "createdAtEpochMillis",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         }
+                                                     ],
+                                          "primaryKey":  {
+                                                             "autoGenerate":  false,
+                                                             "columnNames":  [
+                                                                                 "exerciseId"
+                                                                             ]
+                                                         },
+                                          "indices":  [
+
+                                                      ],
+                                          "foreignKeys":  [
+
+                                                          ]
+                                      },
+                                      {
+                                          "tableName":  "recent_exercises",
+                                          "createSql":  "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`exerciseId` TEXT NOT NULL, `lastUsedAtEpochMillis` INTEGER NOT NULL, PRIMARY KEY(`exerciseId`))",
+                                          "fields":  [
+                                                         {
+                                                             "fieldPath":  "exerciseId",
+                                                             "columnName":  "exerciseId",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "lastUsedAtEpochMillis",
+                                                             "columnName":  "lastUsedAtEpochMillis",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         }
+                                                     ],
+                                          "primaryKey":  {
+                                                             "autoGenerate":  false,
+                                                             "columnNames":  [
+                                                                                 "exerciseId"
+                                                                             ]
+                                                         },
+                                          "indices":  [
+
+                                                      ],
+                                          "foreignKeys":  [
+
+                                                          ]
+                                      },
+                                      {
+                                          "tableName":  "seed_metadata",
+                                          "createSql":  "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`key` TEXT NOT NULL, `version` INTEGER NOT NULL, `importedAtEpochMillis` INTEGER NOT NULL, PRIMARY KEY(`key`))",
+                                          "fields":  [
+                                                         {
+                                                             "fieldPath":  "key",
+                                                             "columnName":  "key",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "version",
+                                                             "columnName":  "version",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "importedAtEpochMillis",
+                                                             "columnName":  "importedAtEpochMillis",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         }
+                                                     ],
+                                          "primaryKey":  {
+                                                             "autoGenerate":  false,
+                                                             "columnNames":  [
+                                                                                 "key"
+                                                                             ]
+                                                         },
+                                          "indices":  [
+
+                                                      ],
+                                          "foreignKeys":  [
+
+                                                          ]
+                                      },
+                                      {
+                                          "tableName":  "weekly_plans",
+                                          "createSql":  "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `weekStartDate` TEXT NOT NULL, `createdAtEpochMillis` INTEGER NOT NULL, `updatedAtEpochMillis` INTEGER NOT NULL)",
+                                          "fields":  [
+                                                         {
+                                                             "fieldPath":  "id",
+                                                             "columnName":  "id",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "weekStartDate",
+                                                             "columnName":  "weekStartDate",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "createdAtEpochMillis",
+                                                             "columnName":  "createdAtEpochMillis",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "updatedAtEpochMillis",
+                                                             "columnName":  "updatedAtEpochMillis",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         }
+                                                     ],
+                                          "primaryKey":  {
+                                                             "autoGenerate":  true,
+                                                             "columnNames":  [
+                                                                                 "id"
+                                                                             ]
+                                                         },
+                                          "indices":  [
+                                                          {
+                                                              "name":  "index_weekly_plans_weekStartDate",
+                                                              "unique":  true,
+                                                              "columnNames":  [
+                                                                                  "weekStartDate"
+                                                                              ],
+                                                              "orders":  [
+
+                                                                         ],
+                                                              "createSql":  "CREATE UNIQUE INDEX IF NOT EXISTS `index_weekly_plans_weekStartDate` ON `${TABLE_NAME}` (`weekStartDate`)"
+                                                          }
+                                                      ],
+                                          "foreignKeys":  [
+
+                                                          ]
+                                      },
+                                      {
+                                          "tableName":  "plan_days",
+                                          "createSql":  "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`planId` INTEGER NOT NULL, `dayOfWeek` TEXT NOT NULL, PRIMARY KEY(`planId`, `dayOfWeek`))",
+                                          "fields":  [
+                                                         {
+                                                             "fieldPath":  "planId",
+                                                             "columnName":  "planId",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "dayOfWeek",
+                                                             "columnName":  "dayOfWeek",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         }
+                                                     ],
+                                          "primaryKey":  {
+                                                             "autoGenerate":  false,
+                                                             "columnNames":  [
+                                                                                 "planId",
+                                                                                 "dayOfWeek"
+                                                                             ]
+                                                         },
+                                          "indices":  [
+
+                                                      ],
+                                          "foreignKeys":  [
+
+                                                          ]
+                                      },
+                                      {
+                                          "tableName":  "plan_exercises",
+                                          "createSql":  "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `planId` INTEGER NOT NULL, `dayOfWeek` TEXT NOT NULL, `exerciseId` TEXT NOT NULL, `exerciseName` TEXT NOT NULL, `exerciseShortDescription` TEXT NOT NULL, `orderIndex` INTEGER NOT NULL, `setCount` INTEGER NOT NULL, `targetType` TEXT NOT NULL, `targetReps` INTEGER, `targetDurationSeconds` INTEGER, `weightKg` REAL, `restSeconds` INTEGER, `notes` TEXT NOT NULL, `warmUpSets` INTEGER NOT NULL, `progressiveOverload` INTEGER NOT NULL)",
+                                          "fields":  [
+                                                         {
+                                                             "fieldPath":  "id",
+                                                             "columnName":  "id",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "planId",
+                                                             "columnName":  "planId",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "dayOfWeek",
+                                                             "columnName":  "dayOfWeek",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "exerciseId",
+                                                             "columnName":  "exerciseId",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "exerciseName",
+                                                             "columnName":  "exerciseName",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "exerciseShortDescription",
+                                                             "columnName":  "exerciseShortDescription",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "orderIndex",
+                                                             "columnName":  "orderIndex",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "setCount",
+                                                             "columnName":  "setCount",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "targetType",
+                                                             "columnName":  "targetType",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "targetReps",
+                                                             "columnName":  "targetReps",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "targetDurationSeconds",
+                                                             "columnName":  "targetDurationSeconds",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "weightKg",
+                                                             "columnName":  "weightKg",
+                                                             "affinity":  "REAL",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "restSeconds",
+                                                             "columnName":  "restSeconds",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "notes",
+                                                             "columnName":  "notes",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "warmUpSets",
+                                                             "columnName":  "warmUpSets",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "progressiveOverload",
+                                                             "columnName":  "progressiveOverload",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         }
+                                                     ],
+                                          "primaryKey":  {
+                                                             "autoGenerate":  true,
+                                                             "columnNames":  [
+                                                                                 "id"
+                                                                             ]
+                                                         },
+                                          "indices":  [
+                                                          {
+                                                              "name":  "index_plan_exercises_planId_dayOfWeek",
+                                                              "unique":  false,
+                                                              "columnNames":  [
+                                                                                  "planId",
+                                                                                  "dayOfWeek"
+                                                                              ],
+                                                              "orders":  [
+
+                                                                         ],
+                                                              "createSql":  "CREATE INDEX IF NOT EXISTS `index_plan_exercises_planId_dayOfWeek` ON `${TABLE_NAME}` (`planId`, `dayOfWeek`)"
+                                                          },
+                                                          {
+                                                              "name":  "index_plan_exercises_exerciseId",
+                                                              "unique":  false,
+                                                              "columnNames":  [
+                                                                                  "exerciseId"
+                                                                              ],
+                                                              "orders":  [
+
+                                                                         ],
+                                                              "createSql":  "CREATE INDEX IF NOT EXISTS `index_plan_exercises_exerciseId` ON `${TABLE_NAME}` (`exerciseId`)"
+                                                          }
+                                                      ],
+                                          "foreignKeys":  [
+
+                                                          ]
+                                      },
+                                      {
+                                          "tableName":  "program_templates",
+                                          "createSql":  "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `name` TEXT NOT NULL, `createdAtEpochMillis` INTEGER NOT NULL)",
+                                          "fields":  [
+                                                         {
+                                                             "fieldPath":  "id",
+                                                             "columnName":  "id",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "name",
+                                                             "columnName":  "name",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "createdAtEpochMillis",
+                                                             "columnName":  "createdAtEpochMillis",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         }
+                                                     ],
+                                          "primaryKey":  {
+                                                             "autoGenerate":  true,
+                                                             "columnNames":  [
+                                                                                 "id"
+                                                                             ]
+                                                         },
+                                          "indices":  [
+
+                                                      ],
+                                          "foreignKeys":  [
+
+                                                          ]
+                                      },
+                                      {
+                                          "tableName":  "program_template_exercises",
+                                          "createSql":  "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `templateId` INTEGER NOT NULL, `dayOfWeek` TEXT NOT NULL, `exerciseId` TEXT NOT NULL, `exerciseName` TEXT NOT NULL, `exerciseShortDescription` TEXT NOT NULL, `orderIndex` INTEGER NOT NULL, `setCount` INTEGER NOT NULL, `targetType` TEXT NOT NULL, `targetReps` INTEGER, `targetDurationSeconds` INTEGER, `weightKg` REAL, `restSeconds` INTEGER, `notes` TEXT NOT NULL, `warmUpSets` INTEGER NOT NULL, `progressiveOverload` INTEGER NOT NULL)",
+                                          "fields":  [
+                                                         {
+                                                             "fieldPath":  "id",
+                                                             "columnName":  "id",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "templateId",
+                                                             "columnName":  "templateId",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "dayOfWeek",
+                                                             "columnName":  "dayOfWeek",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "exerciseId",
+                                                             "columnName":  "exerciseId",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "exerciseName",
+                                                             "columnName":  "exerciseName",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "exerciseShortDescription",
+                                                             "columnName":  "exerciseShortDescription",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "orderIndex",
+                                                             "columnName":  "orderIndex",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "setCount",
+                                                             "columnName":  "setCount",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "targetType",
+                                                             "columnName":  "targetType",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "targetReps",
+                                                             "columnName":  "targetReps",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "targetDurationSeconds",
+                                                             "columnName":  "targetDurationSeconds",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "weightKg",
+                                                             "columnName":  "weightKg",
+                                                             "affinity":  "REAL",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "restSeconds",
+                                                             "columnName":  "restSeconds",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "notes",
+                                                             "columnName":  "notes",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "warmUpSets",
+                                                             "columnName":  "warmUpSets",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "progressiveOverload",
+                                                             "columnName":  "progressiveOverload",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         }
+                                                     ],
+                                          "primaryKey":  {
+                                                             "autoGenerate":  true,
+                                                             "columnNames":  [
+                                                                                 "id"
+                                                                             ]
+                                                         },
+                                          "indices":  [
+                                                          {
+                                                              "name":  "index_program_template_exercises_templateId_dayOfWeek",
+                                                              "unique":  false,
+                                                              "columnNames":  [
+                                                                                  "templateId",
+                                                                                  "dayOfWeek"
+                                                                              ],
+                                                              "orders":  [
+
+                                                                         ],
+                                                              "createSql":  "CREATE INDEX IF NOT EXISTS `index_program_template_exercises_templateId_dayOfWeek` ON `${TABLE_NAME}` (`templateId`, `dayOfWeek`)"
+                                                          },
+                                                          {
+                                                              "name":  "index_program_template_exercises_exerciseId",
+                                                              "unique":  false,
+                                                              "columnNames":  [
+                                                                                  "exerciseId"
+                                                                              ],
+                                                              "orders":  [
+
+                                                                         ],
+                                                              "createSql":  "CREATE INDEX IF NOT EXISTS `index_program_template_exercises_exerciseId` ON `${TABLE_NAME}` (`exerciseId`)"
+                                                          }
+                                                      ],
+                                          "foreignKeys":  [
+
+                                                          ]
+                                      },
+                                      {
+                                          "tableName":  "workout_sessions",
+                                          "createSql":  "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `sourceDayOfWeek` TEXT, `startedAtEpochMillis` INTEGER NOT NULL, `completedAtEpochMillis` INTEGER, `abandonedAtEpochMillis` INTEGER, `status` TEXT NOT NULL, `currentExerciseIndex` INTEGER NOT NULL, `completedSetCount` INTEGER, `completedExerciseCount` INTEGER, `skippedExerciseCount` INTEGER, `totalVolumeKg` REAL, `estimatedCalories` REAL)",
+                                          "fields":  [
+                                                         {
+                                                             "fieldPath":  "id",
+                                                             "columnName":  "id",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "sourceDayOfWeek",
+                                                             "columnName":  "sourceDayOfWeek",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "startedAtEpochMillis",
+                                                             "columnName":  "startedAtEpochMillis",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "completedAtEpochMillis",
+                                                             "columnName":  "completedAtEpochMillis",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "abandonedAtEpochMillis",
+                                                             "columnName":  "abandonedAtEpochMillis",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "status",
+                                                             "columnName":  "status",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "currentExerciseIndex",
+                                                             "columnName":  "currentExerciseIndex",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "completedSetCount",
+                                                             "columnName":  "completedSetCount",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "completedExerciseCount",
+                                                             "columnName":  "completedExerciseCount",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "skippedExerciseCount",
+                                                             "columnName":  "skippedExerciseCount",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "totalVolumeKg",
+                                                             "columnName":  "totalVolumeKg",
+                                                             "affinity":  "REAL",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "estimatedCalories",
+                                                             "columnName":  "estimatedCalories",
+                                                             "affinity":  "REAL",
+                                                             "notNull":  false
+                                                         }
+                                                     ],
+                                          "primaryKey":  {
+                                                             "autoGenerate":  true,
+                                                             "columnNames":  [
+                                                                                 "id"
+                                                                             ]
+                                                         },
+                                          "indices":  [
+                                                          {
+                                                              "name":  "index_workout_sessions_status",
+                                                              "unique":  false,
+                                                              "columnNames":  [
+                                                                                  "status"
+                                                                              ],
+                                                              "orders":  [
+
+                                                                         ],
+                                                              "createSql":  "CREATE INDEX IF NOT EXISTS `index_workout_sessions_status` ON `${TABLE_NAME}` (`status`)"
+                                                          }
+                                                      ],
+                                          "foreignKeys":  [
+
+                                                          ]
+                                      },
+                                      {
+                                          "tableName":  "session_exercises",
+                                          "createSql":  "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `sessionId` INTEGER NOT NULL, `exerciseId` TEXT NOT NULL, `exerciseName` TEXT NOT NULL, `exerciseShortDescription` TEXT NOT NULL, `orderIndex` INTEGER NOT NULL, `sourcePlanExerciseId` INTEGER, `sourceWeekPlanId` INTEGER, `sourceDayOfWeek` TEXT, `setCount` INTEGER NOT NULL, `targetType` TEXT NOT NULL, `targetReps` INTEGER, `targetDurationSeconds` INTEGER, `weightKg` REAL, `restSeconds` INTEGER, `notes` TEXT NOT NULL, `warmUpSets` INTEGER NOT NULL, `progressiveOverload` INTEGER NOT NULL, `status` TEXT NOT NULL, `wasReplaced` INTEGER NOT NULL)",
+                                          "fields":  [
+                                                         {
+                                                             "fieldPath":  "id",
+                                                             "columnName":  "id",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "sessionId",
+                                                             "columnName":  "sessionId",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "exerciseId",
+                                                             "columnName":  "exerciseId",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "exerciseName",
+                                                             "columnName":  "exerciseName",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "exerciseShortDescription",
+                                                             "columnName":  "exerciseShortDescription",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "orderIndex",
+                                                             "columnName":  "orderIndex",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "sourcePlanExerciseId",
+                                                             "columnName":  "sourcePlanExerciseId",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "sourceWeekPlanId",
+                                                             "columnName":  "sourceWeekPlanId",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "sourceDayOfWeek",
+                                                             "columnName":  "sourceDayOfWeek",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "setCount",
+                                                             "columnName":  "setCount",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "targetType",
+                                                             "columnName":  "targetType",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "targetReps",
+                                                             "columnName":  "targetReps",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "targetDurationSeconds",
+                                                             "columnName":  "targetDurationSeconds",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "weightKg",
+                                                             "columnName":  "weightKg",
+                                                             "affinity":  "REAL",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "restSeconds",
+                                                             "columnName":  "restSeconds",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "notes",
+                                                             "columnName":  "notes",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "warmUpSets",
+                                                             "columnName":  "warmUpSets",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "progressiveOverload",
+                                                             "columnName":  "progressiveOverload",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "status",
+                                                             "columnName":  "status",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "wasReplaced",
+                                                             "columnName":  "wasReplaced",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         }
+                                                     ],
+                                          "primaryKey":  {
+                                                             "autoGenerate":  true,
+                                                             "columnNames":  [
+                                                                                 "id"
+                                                                             ]
+                                                         },
+                                          "indices":  [
+                                                          {
+                                                              "name":  "index_session_exercises_sessionId_orderIndex",
+                                                              "unique":  false,
+                                                              "columnNames":  [
+                                                                                  "sessionId",
+                                                                                  "orderIndex"
+                                                                              ],
+                                                              "orders":  [
+
+                                                                         ],
+                                                              "createSql":  "CREATE INDEX IF NOT EXISTS `index_session_exercises_sessionId_orderIndex` ON `${TABLE_NAME}` (`sessionId`, `orderIndex`)"
+                                                          },
+                                                          {
+                                                              "name":  "index_session_exercises_exerciseId",
+                                                              "unique":  false,
+                                                              "columnNames":  [
+                                                                                  "exerciseId"
+                                                                              ],
+                                                              "orders":  [
+
+                                                                         ],
+                                                              "createSql":  "CREATE INDEX IF NOT EXISTS `index_session_exercises_exerciseId` ON `${TABLE_NAME}` (`exerciseId`)"
+                                                          }
+                                                      ],
+                                          "foreignKeys":  [
+
+                                                          ]
+                                      },
+                                      {
+                                          "tableName":  "set_records",
+                                          "createSql":  "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `sessionExerciseId` INTEGER NOT NULL, `setIndex` INTEGER NOT NULL, `targetType` TEXT NOT NULL, `targetReps` INTEGER, `targetDurationSeconds` INTEGER, `targetWeightKg` REAL, `actualReps` INTEGER, `actualDurationSeconds` INTEGER, `actualWeightKg` REAL, `status` TEXT NOT NULL, `notes` TEXT NOT NULL, `rpe` INTEGER, `isExtraSet` INTEGER NOT NULL, `isWarmUpSet` INTEGER NOT NULL)",
+                                          "fields":  [
+                                                         {
+                                                             "fieldPath":  "id",
+                                                             "columnName":  "id",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "sessionExerciseId",
+                                                             "columnName":  "sessionExerciseId",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "setIndex",
+                                                             "columnName":  "setIndex",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "targetType",
+                                                             "columnName":  "targetType",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "targetReps",
+                                                             "columnName":  "targetReps",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "targetDurationSeconds",
+                                                             "columnName":  "targetDurationSeconds",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "targetWeightKg",
+                                                             "columnName":  "targetWeightKg",
+                                                             "affinity":  "REAL",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "actualReps",
+                                                             "columnName":  "actualReps",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "actualDurationSeconds",
+                                                             "columnName":  "actualDurationSeconds",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "actualWeightKg",
+                                                             "columnName":  "actualWeightKg",
+                                                             "affinity":  "REAL",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "status",
+                                                             "columnName":  "status",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "notes",
+                                                             "columnName":  "notes",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "rpe",
+                                                             "columnName":  "rpe",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "isExtraSet",
+                                                             "columnName":  "isExtraSet",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "isWarmUpSet",
+                                                             "columnName":  "isWarmUpSet",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         }
+                                                     ],
+                                          "primaryKey":  {
+                                                             "autoGenerate":  true,
+                                                             "columnNames":  [
+                                                                                 "id"
+                                                                             ]
+                                                         },
+                                          "indices":  [
+                                                          {
+                                                              "name":  "index_set_records_sessionExerciseId_setIndex",
+                                                              "unique":  false,
+                                                              "columnNames":  [
+                                                                                  "sessionExerciseId",
+                                                                                  "setIndex"
+                                                                              ],
+                                                              "orders":  [
+
+                                                                         ],
+                                                              "createSql":  "CREATE INDEX IF NOT EXISTS `index_set_records_sessionExerciseId_setIndex` ON `${TABLE_NAME}` (`sessionExerciseId`, `setIndex`)"
+                                                          }
+                                                      ],
+                                          "foreignKeys":  [
+
+                                                          ]
+                                      },
+                                      {
+                                          "tableName":  "rest_timer_records",
+                                          "createSql":  "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `sessionId` INTEGER NOT NULL, `sessionExerciseId` INTEGER NOT NULL, `sourceSetRecordId` INTEGER, `durationSeconds` INTEGER NOT NULL, `startedAtEpochMillis` INTEGER NOT NULL, `endsAtEpochMillis` INTEGER NOT NULL, `stoppedAtEpochMillis` INTEGER, `isActive` INTEGER NOT NULL)",
+                                          "fields":  [
+                                                         {
+                                                             "fieldPath":  "id",
+                                                             "columnName":  "id",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "sessionId",
+                                                             "columnName":  "sessionId",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "sessionExerciseId",
+                                                             "columnName":  "sessionExerciseId",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "sourceSetRecordId",
+                                                             "columnName":  "sourceSetRecordId",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "durationSeconds",
+                                                             "columnName":  "durationSeconds",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "startedAtEpochMillis",
+                                                             "columnName":  "startedAtEpochMillis",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "endsAtEpochMillis",
+                                                             "columnName":  "endsAtEpochMillis",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "stoppedAtEpochMillis",
+                                                             "columnName":  "stoppedAtEpochMillis",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "isActive",
+                                                             "columnName":  "isActive",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         }
+                                                     ],
+                                          "primaryKey":  {
+                                                             "autoGenerate":  true,
+                                                             "columnNames":  [
+                                                                                 "id"
+                                                                             ]
+                                                         },
+                                          "indices":  [
+                                                          {
+                                                              "name":  "index_rest_timer_records_sessionId_isActive",
+                                                              "unique":  false,
+                                                              "columnNames":  [
+                                                                                  "sessionId",
+                                                                                  "isActive"
+                                                                              ],
+                                                              "orders":  [
+
+                                                                         ],
+                                                              "createSql":  "CREATE INDEX IF NOT EXISTS `index_rest_timer_records_sessionId_isActive` ON `${TABLE_NAME}` (`sessionId`, `isActive`)"
+                                                          }
+                                                      ],
+                                          "foreignKeys":  [
+
+                                                          ]
+                                      },
+                                      {
+                                          "tableName":  "personal_record_candidates",
+                                          "createSql":  "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `sessionId` INTEGER NOT NULL, `exerciseId` TEXT NOT NULL, `exerciseName` TEXT NOT NULL, `reason` TEXT NOT NULL, `valueLabel` TEXT NOT NULL)",
+                                          "fields":  [
+                                                         {
+                                                             "fieldPath":  "id",
+                                                             "columnName":  "id",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "sessionId",
+                                                             "columnName":  "sessionId",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "exerciseId",
+                                                             "columnName":  "exerciseId",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "exerciseName",
+                                                             "columnName":  "exerciseName",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "reason",
+                                                             "columnName":  "reason",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "valueLabel",
+                                                             "columnName":  "valueLabel",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         }
+                                                     ],
+                                          "primaryKey":  {
+                                                             "autoGenerate":  true,
+                                                             "columnNames":  [
+                                                                                 "id"
+                                                                             ]
+                                                         },
+                                          "indices":  [
+                                                          {
+                                                              "name":  "index_personal_record_candidates_sessionId",
+                                                              "unique":  false,
+                                                              "columnNames":  [
+                                                                                  "sessionId"
+                                                                              ],
+                                                              "orders":  [
+
+                                                                         ],
+                                                              "createSql":  "CREATE INDEX IF NOT EXISTS `index_personal_record_candidates_sessionId` ON `${TABLE_NAME}` (`sessionId`)"
+                                                          }
+                                                      ],
+                                          "foreignKeys":  [
+
+                                                          ]
+                                      },
+                                      {
+                                          "tableName":  "body_weight_entries",
+                                          "createSql":  "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `recordedAtEpochMillis` INTEGER NOT NULL, `weightKg` REAL NOT NULL)",
+                                          "fields":  [
+                                                         {
+                                                             "fieldPath":  "id",
+                                                             "columnName":  "id",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "recordedAtEpochMillis",
+                                                             "columnName":  "recordedAtEpochMillis",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "weightKg",
+                                                             "columnName":  "weightKg",
+                                                             "affinity":  "REAL",
+                                                             "notNull":  true
+                                                         }
+                                                     ],
+                                          "primaryKey":  {
+                                                             "autoGenerate":  true,
+                                                             "columnNames":  [
+                                                                                 "id"
+                                                                             ]
+                                                         },
+                                          "indices":  [
+                                                          {
+                                                              "name":  "index_body_weight_entries_recordedAtEpochMillis",
+                                                              "unique":  false,
+                                                              "columnNames":  [
+                                                                                  "recordedAtEpochMillis"
+                                                                              ],
+                                                              "orders":  [
+
+                                                                         ],
+                                                              "createSql":  "CREATE INDEX IF NOT EXISTS `index_body_weight_entries_recordedAtEpochMillis` ON `${TABLE_NAME}` (`recordedAtEpochMillis`)"
+                                                          }
+                                                      ],
+                                          "foreignKeys":  [
+
+                                                          ]
+                                      },
+                                      {
+                                          "tableName":  "nutrition_profile",
+                                          "createSql":  "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER NOT NULL, `mealsPerDay` INTEGER NOT NULL, `diningMode` TEXT NOT NULL, `cookingEffort` TEXT NOT NULL, `avoidanceNotes` TEXT NOT NULL, `updatedAtEpochMillis` INTEGER NOT NULL, PRIMARY KEY(`id`))",
+                                          "fields":  [
+                                                         {
+                                                             "fieldPath":  "id",
+                                                             "columnName":  "id",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "mealsPerDay",
+                                                             "columnName":  "mealsPerDay",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "diningMode",
+                                                             "columnName":  "diningMode",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "cookingEffort",
+                                                             "columnName":  "cookingEffort",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "avoidanceNotes",
+                                                             "columnName":  "avoidanceNotes",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "updatedAtEpochMillis",
+                                                             "columnName":  "updatedAtEpochMillis",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         }
+                                                     ],
+                                          "primaryKey":  {
+                                                             "autoGenerate":  false,
+                                                             "columnNames":  [
+                                                                                 "id"
+                                                                             ]
+                                                         },
+                                          "indices":  [
+
+                                                      ],
+                                          "foreignKeys":  [
+
+                                                          ]
+                                      },
+                                      {
+                                          "tableName":  "sync_queue_items",
+                                          "createSql":  "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `entityType` TEXT NOT NULL, `entityId` TEXT NOT NULL, `syncState` TEXT NOT NULL, `attemptCount` INTEGER NOT NULL, `queuedAtEpochMillis` INTEGER NOT NULL, `updatedAtEpochMillis` INTEGER NOT NULL, `lastErrorMessage` TEXT)",
+                                          "fields":  [
+                                                         {
+                                                             "fieldPath":  "id",
+                                                             "columnName":  "id",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "entityType",
+                                                             "columnName":  "entityType",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "entityId",
+                                                             "columnName":  "entityId",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "syncState",
+                                                             "columnName":  "syncState",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "attemptCount",
+                                                             "columnName":  "attemptCount",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "queuedAtEpochMillis",
+                                                             "columnName":  "queuedAtEpochMillis",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "updatedAtEpochMillis",
+                                                             "columnName":  "updatedAtEpochMillis",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "lastErrorMessage",
+                                                             "columnName":  "lastErrorMessage",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  false
+                                                         }
+                                                     ],
+                                          "primaryKey":  {
+                                                             "autoGenerate":  true,
+                                                             "columnNames":  [
+                                                                                 "id"
+                                                                             ]
+                                                         },
+                                          "indices":  [
+                                                          {
+                                                              "name":  "index_sync_queue_items_entityType_entityId",
+                                                              "unique":  true,
+                                                              "columnNames":  [
+                                                                                  "entityType",
+                                                                                  "entityId"
+                                                                              ],
+                                                              "orders":  [
+
+                                                                         ],
+                                                              "createSql":  "CREATE UNIQUE INDEX IF NOT EXISTS `index_sync_queue_items_entityType_entityId` ON `${TABLE_NAME}` (`entityType`, `entityId`)"
+                                                          },
+                                                          {
+                                                              "name":  "index_sync_queue_items_syncState",
+                                                              "unique":  false,
+                                                              "columnNames":  [
+                                                                                  "syncState"
+                                                                              ],
+                                                              "orders":  [
+
+                                                                         ],
+                                                              "createSql":  "CREATE INDEX IF NOT EXISTS `index_sync_queue_items_syncState` ON `${TABLE_NAME}` (`syncState`)"
+                                                          }
+                                                      ],
+                                          "foreignKeys":  [
+
+                                                          ]
+                                      },
+                                      {
+                                          "tableName":  "export_jobs",
+                                          "createSql":  "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `fileName` TEXT NOT NULL, `destinationUri` TEXT NOT NULL, `requestedAtEpochMillis` INTEGER NOT NULL, `completedAtEpochMillis` INTEGER, `status` TEXT NOT NULL, `errorMessage` TEXT)",
+                                          "fields":  [
+                                                         {
+                                                             "fieldPath":  "id",
+                                                             "columnName":  "id",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "fileName",
+                                                             "columnName":  "fileName",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "destinationUri",
+                                                             "columnName":  "destinationUri",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "requestedAtEpochMillis",
+                                                             "columnName":  "requestedAtEpochMillis",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "completedAtEpochMillis",
+                                                             "columnName":  "completedAtEpochMillis",
+                                                             "affinity":  "INTEGER",
+                                                             "notNull":  false
+                                                         },
+                                                         {
+                                                             "fieldPath":  "status",
+                                                             "columnName":  "status",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  true
+                                                         },
+                                                         {
+                                                             "fieldPath":  "errorMessage",
+                                                             "columnName":  "errorMessage",
+                                                             "affinity":  "TEXT",
+                                                             "notNull":  false
+                                                         }
+                                                     ],
+                                          "primaryKey":  {
+                                                             "autoGenerate":  true,
+                                                             "columnNames":  [
+                                                                                 "id"
+                                                                             ]
+                                                         },
+                                          "indices":  [
+
+                                                      ],
+                                          "foreignKeys":  [
+
+                                                          ]
+                                      }
+                                  ],
+                     "views":  [
+
+                               ],
+                     "setupQueries":  [
+                                          "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+                                          "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, \u00275499dc4593a9ced64a1251ca78df4a81\u0027)"
+                                      ]
+                 }
+}

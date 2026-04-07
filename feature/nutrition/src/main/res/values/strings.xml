@@ -1,0 +1,99 @@
+<resources>
+    <string name="nutrition_title">饮食建议</string>
+    <string name="nutrition_action_back">返回</string>
+    <string name="nutrition_action_cancel">取消</string>
+    <string name="nutrition_action_save">保存</string>
+    <string name="nutrition_loading">正在生成饮食建议…</string>
+    <string name="nutrition_empty_title">还没有可用的营养资料</string>
+    <string name="nutrition_empty_message">完成引导并保存基础资料后，这里会生成本地饮食建议。</string>
+    <string name="nutrition_error_title">饮食建议加载失败</string>
+    <string name="nutrition_error_message">请稍后重试，或重新进入饮食建议页。</string>
+
+    <string name="nutrition_notice_title">建议口径</string>
+    <string name="nutrition_notice_body">以下内容全部基于本地规则估算，只作为建议、估算和参考，不替代专业医疗或营养诊断。</string>
+    <string name="nutrition_calorie_title">每日热量建议</string>
+    <string name="nutrition_calorie_value">%1$d kcal / 天</string>
+    <string name="nutrition_calorie_subtitle">维护热量约 %1$d kcal，活动系数 %2$s，目标调整 %3$+d kcal，最低保护线 %4$d kcal。</string>
+    <string name="nutrition_macro_title">宏量营养建议</string>
+    <string name="nutrition_macro_summary">蛋白 %1$dg / 碳水 %2$dg / 脂肪 %3$dg</string>
+    <string name="nutrition_macro_detail">蛋白按 %1$s g/kg 估算，脂肪按 %2$s g/kg 估算，碳水为剩余热量换算。</string>
+    <string name="nutrition_meal_title">1 日餐单模板</string>
+    <string name="nutrition_meal_item_title">%1$s：%2$s</string>
+    <string name="nutrition_swap_title">食物替换建议</string>
+    <string name="nutrition_tip_title">训练日前后建议</string>
+    <string name="nutrition_tip_item_title">%1$s：%2$s</string>
+    <string name="nutrition_edit_preferences">编辑营养偏好</string>
+
+    <string name="nutrition_editor_title">编辑营养偏好</string>
+    <string name="nutrition_editor_diet_tags">饮食标签</string>
+    <string name="nutrition_editor_diet_notes">饮食备注</string>
+    <string name="nutrition_editor_meals_per_day">每天几餐</string>
+    <string name="nutrition_editor_dining_mode">就餐方式</string>
+    <string name="nutrition_editor_cooking_effort">备餐投入</string>
+    <string name="nutrition_editor_avoidance_notes">额外回避或忌口</string>
+    <string name="nutrition_meals_per_day_value">%1$d 餐</string>
+
+    <string name="nutrition_slot_breakfast">早餐</string>
+    <string name="nutrition_slot_morning_snack">上午加餐</string>
+    <string name="nutrition_slot_lunch">午餐</string>
+    <string name="nutrition_slot_afternoon_snack">下午加餐</string>
+    <string name="nutrition_slot_dinner">晚餐</string>
+    <string name="nutrition_slot_pre_workout">训练前</string>
+    <string name="nutrition_slot_post_workout">训练后</string>
+
+    <string name="nutrition_meal_breakfast_protein_oats_title">高蛋白燕麦杯</string>
+    <string name="nutrition_meal_breakfast_protein_oats_body">用燕麦、牛奶或豆奶、蛋白粉和水果快速组合，适合训练日上午稳定补能。</string>
+    <string name="nutrition_meal_breakfast_tofu_wrap_title">豆腐卷饼早餐</string>
+    <string name="nutrition_meal_breakfast_tofu_wrap_body">把豆腐、鸡蛋替代品和生菜卷进全麦饼，兼顾植物蛋白和饱腹感。</string>
+    <string name="nutrition_meal_breakfast_yogurt_cup_title">酸奶水果杯</string>
+    <string name="nutrition_meal_breakfast_yogurt_cup_body">原味酸奶配水果和坚果，准备时间短，适合想省事的早晨。</string>
+
+    <string name="nutrition_meal_lunch_balanced_bowl_title">均衡能量碗</string>
+    <string name="nutrition_meal_lunch_balanced_bowl_body">一份主食、一份瘦蛋白和两份蔬菜，适合大多数增肌或维持目标。</string>
+    <string name="nutrition_meal_lunch_vegetarian_bowl_title">植物蛋白便当碗</string>
+    <string name="nutrition_meal_lunch_vegetarian_bowl_body">以豆制品、全谷物和豆类为主，保证午餐蛋白和纤维不掉线。</string>
+    <string name="nutrition_meal_lunch_takeout_combo_title">外食组合午餐</string>
+    <string name="nutrition_meal_lunch_takeout_combo_body">优先点双份蔬菜、清爽主食和一份明确蛋白来源，外食也能控制结构。</string>
+
+    <string name="nutrition_meal_snack_yogurt_fruit_title">酸奶加水果</string>
+    <string name="nutrition_meal_snack_yogurt_fruit_body">适合两餐之间补充能量，控制份量的同时提升蛋白质摄入。</string>
+    <string name="nutrition_meal_snack_nuts_fruit_title">坚果加水果</string>
+    <string name="nutrition_meal_snack_nuts_fruit_body">便于随身带着走，适合乳糖回避或外出日使用。</string>
+    <string name="nutrition_meal_snack_protein_shake_title">蛋白奶昔加香蕉</string>
+    <string name="nutrition_meal_snack_protein_shake_body">准备成本低，适合训练后或下午状态下滑时快速补充。</string>
+    <string name="nutrition_meal_snack_egg_sandwich_title">鸡蛋三明治</string>
+    <string name="nutrition_meal_snack_egg_sandwich_body">如果愿意稍微准备一下，这个组合更顶饱，也方便控制份量。</string>
+
+    <string name="nutrition_meal_dinner_lean_plate_title">瘦蛋白晚餐盘</string>
+    <string name="nutrition_meal_dinner_lean_plate_body">用鸡胸、鱼类或豆制品搭配蔬菜和适量主食，适合作为收尾主餐。</string>
+    <string name="nutrition_meal_dinner_home_stir_fry_title">家常快炒晚餐</string>
+    <string name="nutrition_meal_dinner_home_stir_fry_body">提前备好蛋白和蔬菜，十几分钟就能完成一餐，适合愿意认真备餐的人。</string>
+    <string name="nutrition_meal_dinner_tofu_plate_title">豆腐蔬菜晚餐盘</string>
+    <string name="nutrition_meal_dinner_tofu_plate_body">以豆腐、菌菇和深色蔬菜为主，结构简单，适合植物性饮食偏好。</string>
+
+    <string name="nutrition_swap_sugary_drink_title">含糖饮料换成无糖饮品</string>
+    <string name="nutrition_swap_sugary_drink_body">把奶茶、汽水或果汁换成无糖茶、气泡水或美式，通常是最省力的减热量动作。</string>
+    <string name="nutrition_swap_refined_carb_title">精制主食换成高纤版本</string>
+    <string name="nutrition_swap_refined_carb_body">白面包或甜点想吃时，优先换成全麦、玉米或土豆，能让饱腹感更稳。</string>
+    <string name="nutrition_swap_fried_side_title">油炸配菜换成蔬菜配菜</string>
+    <string name="nutrition_swap_fried_side_body">点餐时把薯条、炸物换成青菜或清汤，通常能立刻降低额外油脂。</string>
+    <string name="nutrition_swap_sauce_control_title">浓酱重口换成酱料分装</string>
+    <string name="nutrition_swap_sauce_control_body">酱汁单独放、先尝再加，往往比你想象中更能控制外食热量。</string>
+    <string name="nutrition_swap_lean_protein_title">高脂肉类换成更瘦的蛋白</string>
+    <string name="nutrition_swap_lean_protein_body">把肥牛、五花肉的一部分替换成鸡胸、鱼或虾，更容易对齐蛋白目标。</string>
+    <string name="nutrition_swap_plant_protein_upgrade_title">植物蛋白组合做升级</string>
+    <string name="nutrition_swap_plant_protein_upgrade_body">豆腐、豆类和全谷物搭配在一起，能让素食餐更接近完整蛋白结构。</string>
+    <string name="nutrition_swap_dessert_protein_title">甜点换成水果加蛋白</string>
+    <string name="nutrition_swap_dessert_protein_body">想吃甜的时候，先试试水果搭配酸奶或蛋白奶昔，满足感通常更可控。</string>
+    <string name="nutrition_swap_breakfast_protein_title">低蛋白早餐补一份蛋白</string>
+    <string name="nutrition_swap_breakfast_protein_body">如果早餐经常只有面包或粥，补鸡蛋、酸奶或豆浆，会更接近你的恢复目标。</string>
+
+    <string name="nutrition_tip_pre_workout_light_carbs_title">轻碳水提前补能</string>
+    <string name="nutrition_tip_pre_workout_light_carbs_body">训练前 60-90 分钟补一份容易消化的碳水和少量蛋白，通常能让训练状态更稳定。</string>
+    <string name="nutrition_tip_pre_workout_regular_meal_title">主餐和训练时间要错开</string>
+    <string name="nutrition_tip_pre_workout_regular_meal_body">如果你每天餐次不多，尽量让训练前那顿主餐提前 2-3 小时完成，避免顶胃又没能量。</string>
+    <string name="nutrition_tip_post_workout_recovery_plate_title">训练后补蛋白和主食</string>
+    <string name="nutrition_tip_post_workout_recovery_plate_body">训练后 1-2 小时内优先补一份蛋白和一份主食，帮助恢复和下一次训练表现。</string>
+    <string name="nutrition_tip_post_workout_lean_recovery_title">减脂期也别省恢复</string>
+    <string name="nutrition_tip_post_workout_lean_recovery_body">减脂阶段训练后依旧建议先补蛋白，再搭配适量主食，避免恢复不足影响后续计划。</string>
+</resources>
